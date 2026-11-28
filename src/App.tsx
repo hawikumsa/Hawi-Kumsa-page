@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AnimatePresence, MotionConfig, motion } from 'motion/react';
 import { Footer } from './components/Footer';
 import { Navbar } from './components/Navbar';
@@ -77,6 +78,7 @@ export default function App() {
         </main>
 
         <Footer onNavigate={handleNavigate} />
+        <Analytics />
       </div>
     </MotionConfig>
   );
