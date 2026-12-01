@@ -37,8 +37,8 @@ export function Footer({ onNavigate }: FooterProps) {
               </span>
             </a>
             <p className="text-sm leading-relaxed text-[#A8A296] max-w-sm">
-              Private brand &amp; experience consultancy for Addis Ababa’s premier hospitality and
-              real estate leaders.
+              Addis-based bilingual (English &amp; Amharic) brand and guest-experience auditors for
+              hospitality, property, and service businesses.
             </p>
             <p className="text-xs tracking-[0.14em] text-[#C9A45C]">
               Brand &amp; Experience Auditors · Addis Ababa

@@ -19,10 +19,10 @@ interface HomePageProps {
 
 const SECTOR_FILTERS: ('All Sectors' | SectorOption)[] = [
   'All Sectors',
-  'Luxury Hotels & Resorts',
-  'Fine Dining',
-  'Premium Real Estate',
-  'Serviced Residences',
+  'Restaurants & Cafés',
+  'Boutique Hotels',
+  'Real Estate',
+  'Clinics & Services',
 ];
 
 export function HomePage({ onNavigate }: HomePageProps) {
@@ -55,8 +55,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
               <SectionKicker>Brand &amp; Experience Auditors · Addis Ababa</SectionKicker>
 
               <h1 className="font-serif text-[clamp(2.5rem,4.6vw,4.25rem)] font-normal leading-[1.06] tracking-[-0.01em] text-[#F4F1EA]">
-                Luxury built in.{' '}
-                <span className="block italic text-[#E2C789]">Excellence delivered.</span>
+                Clarity built in.{' '}
+                <span className="block italic text-[#E2C789]">Trust delivered.</span>
               </h1>
 
               <p className="text-lg sm:text-xl text-[#F4F1EA]/90 leading-relaxed max-w-2xl font-light">
@@ -72,7 +72,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <PrimaryButton onClick={() => onNavigate('/contact')}>
-                  Book a confidential call
+                  Book a 10-min intro call
                 </PrimaryButton>
                 <SecondaryButton onClick={() => onNavigate('/services')}>
                   Our services
@@ -82,19 +82,19 @@ export function HomePage({ onNavigate }: HomePageProps) {
               {/* Unboxed sector strip */}
               <div className="pt-6 border-t border-[#C9A45C]/15">
                 <p className="text-xs tracking-[0.14em] text-[#A8A296] leading-relaxed">
-                  <span>Luxury Hotels &amp; Resorts</span>
+                  <span>Restaurants &amp; Cafés</span>
                   <span aria-hidden="true" className="mx-2.5 text-[#C9A45C]">
                     ·
                   </span>
-                  <span>Fine Dining</span>
+                  <span>Boutique Hotels</span>
                   <span aria-hidden="true" className="mx-2.5 text-[#C9A45C]">
                     ·
                   </span>
-                  <span>Premium Real Estate</span>
+                  <span>Real Estate</span>
                   <span aria-hidden="true" className="mx-2.5 text-[#C9A45C]">
                     ·
                   </span>
-                  <span>Serviced Residences</span>
+                  <span>Clinics &amp; Services</span>
                 </p>
               </div>
             </motion.div>

@@ -66,7 +66,7 @@ export function ProcessPage({ onNavigate }: ProcessPageProps) {
             </ul>
             <div className="pt-3">
               <PrimaryButton onClick={() => onNavigate('/contact')}>
-                Book a confidential call
+                Book a 10-min intro call
               </PrimaryButton>
             </div>
           </div>

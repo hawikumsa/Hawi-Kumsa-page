@@ -18,10 +18,10 @@ export const BRAND_CONTACT = {
 };
 
 export const SECTORS: SectorOption[] = [
-  'Luxury Hotels & Resorts',
-  'Fine Dining',
-  'Premium Real Estate',
-  'Serviced Residences',
+  'Restaurants & Cafés',
+  'Boutique Hotels',
+  'Real Estate',
+  'Clinics & Services',
   'Other',
 ];
 
@@ -36,7 +36,7 @@ export const ILLUSTRATIVE_FINDINGS: IllustrativeFinding[] = [
   {
     id: 'enquiry-journey',
     lens: 'The enquiry journey',
-    sectorRelevance: ['Premium Real Estate', 'Luxury Hotels & Resorts', 'Serviced Residences'],
+    sectorRelevance: ['Real Estate', 'Boutique Hotels', 'Clinics & Services'],
     observation:
       'An interested buyer or client finds an appealing offer online, but the next step to enquire, book or arrange a viewing is unclear.',
     fix: 'A clear path from interest to enquiry, appointment or reservation, with a direct messaging option.',
@@ -51,7 +51,7 @@ export const ILLUSTRATIVE_FINDINGS: IllustrativeFinding[] = [
   {
     id: 'brand-voice',
     lens: 'Your brand’s voice',
-    sectorRelevance: ['Premium Real Estate', 'Fine Dining', 'Serviced Residences'],
+    sectorRelevance: ['Real Estate', 'Restaurants & Cafés', 'Clinics & Services'],
     observation:
       'A property brochure or service description lists features without conveying the distinctive value of the offer.',
     fix: 'Incisive, benefit-led copy that brings your offer to life and gives prospective clients a compelling reason to choose you.',
@@ -66,7 +66,7 @@ export const ILLUSTRATIVE_FINDINGS: IllustrativeFinding[] = [
   {
     id: 'final-impression',
     lens: 'The final impression',
-    sectorRelevance: ['Premium Real Estate', 'Luxury Hotels & Resorts', 'Fine Dining'],
+    sectorRelevance: ['Real Estate', 'Boutique Hotels', 'Restaurants & Cafés'],
     observation:
       'A positive viewing, consultation or visit ends without a clear next step or a thoughtful follow-up.',
     fix: 'A polished closing sequence and practical follow-up scripts that sustain confidence beyond the first interaction.',
@@ -81,7 +81,7 @@ export const ILLUSTRATIVE_FINDINGS: IllustrativeFinding[] = [
   {
     id: 'online-reputation',
     lens: 'The online reputation',
-    sectorRelevance: ['Luxury Hotels & Resorts', 'Fine Dining', 'Serviced Residences'],
+    sectorRelevance: ['Boutique Hotels', 'Restaurants & Cafés', 'Clinics & Services'],
     observation:
       'Reviews praise the quality of your space or offer, while quieter signals about response times and communication remain unexplored.',
     fix: 'A ranked action plan that protects what customers value and strengthens the moments that build trust.',
@@ -160,7 +160,7 @@ export const PROCESS_STEPS: ProcessStep[] = [
     description:
       'Translating every finding into rewritten copy, technical fixes, and staff scripts.',
     deliverableDetail:
-      'Findings are compiled into your confidential Audit Dossier—complete with side-by-side rewritten copy, prioritised mobile journey blueprints, and front-of-house scripts.',
+      'Findings are compiled into your Audit Dossier—complete with side-by-side rewritten copy, prioritised mobile journey blueprints, and front-of-house scripts.',
   },
   {
     number: '04',
@@ -199,7 +199,7 @@ export const ENGAGEMENT_TIERS: EngagementTier[] = [
     features: [
       'Digital, copy and online reputation diagnostic',
       'One anonymous guest-experience visit',
-      'Confidential dossier with practical staff scripts',
+      'Written dossier with practical staff scripts',
     ],
     defaultImprovement: 'Customer service & mystery shopping audit',
   },
@@ -219,18 +219,11 @@ export const ENGAGEMENT_TIERS: EngagementTier[] = [
   },
 ];
 
-export const DIAGNOSTIC_FEATURES: string[] = [
-  'Brochure, Website & Brand Copy Refinement',
-  'Website Speed & Enquiry Journey Blueprint',
-  'Online Review & Customer Sentiment Analysis',
-  'Anonymous Secret Shopper Report & Staff SOPs',
-];
-
 export const GUIDING_PRINCIPLES = [
   {
     title: 'Discretion',
     description:
-      'We work quietly and anonymously. Every inquiry, visit and finding stays strictly confidential.',
+      'We work quietly and anonymously. Every inquiry, visit and finding stays private.',
   },
   {
     title: 'Objectivity',
@@ -267,6 +260,6 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'what-will-i-receive',
     question: 'What will I receive?',
     answer:
-      'At the close of your audit, you receive a confidential, easy-to-follow Audit Dossier organized by priority. Rather than vague theory, your dossier includes documented evidence of every friction point we found, ready-to-use rewritten copy for your menus or webpages, and a practical step-by-step action checklist your internal team can implement right away—followed by a private debrief walkthrough with you and your key leads.',
+      'At the close of your audit, you receive a clear, easy-to-follow Audit Dossier organized by priority. Rather than vague theory, your dossier includes documented evidence of every friction point we found, ready-to-use rewritten copy for your menus or webpages, and a practical step-by-step action checklist your internal team can implement right away—followed by a private debrief walkthrough with you and your key leads.',
   },
 ];

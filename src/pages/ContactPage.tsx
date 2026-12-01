@@ -157,11 +157,11 @@ export function ContactPage({ initialOptions }: ContactPageProps) {
           >
             <SectionKicker>Private enquiries</SectionKicker>
             <h1 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal text-[#F4F1EA] leading-[1.08]">
-              Book a confidential call
+              Book a 10-min intro call
             </h1>
             <p className="text-lg text-[#A8A296] leading-relaxed">
               Tell us a little about your venue or business, and we will schedule a brief,
-              confidential 10-minute introductory conversation.
+              friendly 10-minute introductory conversation.
             </p>
           </motion.div>
         </div>
@@ -176,7 +176,7 @@ export function ContactPage({ initialOptions }: ContactPageProps) {
               <div className="space-y-2 pb-5 border-b border-[#C9A45C]/15">
                 <p className="text-xs tracking-[0.16em] text-[#C9A45C]">Direct access</p>
                 <p className="text-sm text-[#A8A296] leading-relaxed">
-                  A brief, confidential 10-minute introductory conversation is always our first
+                  A brief, friendly 10-minute introductory conversation is always our first
                   step.
                 </p>
               </div>
@@ -272,7 +272,7 @@ export function ContactPage({ initialOptions }: ContactPageProps) {
                   </h2>
                   <p className="text-base text-[#A8A296] leading-relaxed">
                     Your request has been saved securely for review directly by our lead auditor,
-                    Hawi Kumsa. We will reach out shortly to arrange your confidential 10-minute
+                    Hawi Kumsa. We will reach out shortly to arrange your friendly 10-minute
                     introductory call.
                   </p>
                   <div className="p-4 bg-[#0B0B0C] border border-[#C9A45C]/20 rounded-sm flex flex-wrap items-center justify-between gap-4 text-xs">
@@ -517,12 +517,12 @@ export function ContactPage({ initialOptions }: ContactPageProps) {
                       disabled={isSubmitting}
                       className="w-full sm:w-auto"
                     >
-                      {isSubmitting ? 'Submitting securely...' : 'Request my confidential call'}
+                      {isSubmitting ? 'Submitting securely...' : 'Request my intro call'}
                     </PrimaryButton>
 
                     <div className="space-y-1 text-xs text-[#A8A296] leading-relaxed">
                       <p>
-                        Your inquiry is strictly confidential and reviewed directly by our lead
+                        Your inquiry is private and reviewed directly by our lead
                         auditor.
                       </p>
                       <p className="text-[#C9A45C]/90">

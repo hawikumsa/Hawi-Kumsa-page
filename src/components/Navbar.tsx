@@ -83,7 +83,7 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
               className="!py-2 !px-4 !text-xs !min-h-[40px]"
               showArrow={false}
             >
-              Book a confidential call
+              Book a 10-min intro call
             </PrimaryButton>
           </div>
 
@@ -148,7 +148,7 @@ export function Navbar({ currentRoute, onNavigate }: NavbarProps) {
                 onClick={() => handleLinkClick('/contact')}
                 className="w-full justify-center"
               >
-                Book a confidential call
+                Book a 10-min intro call
               </PrimaryButton>
             </div>
           </motion.div>
