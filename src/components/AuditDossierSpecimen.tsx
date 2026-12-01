@@ -18,7 +18,7 @@ export function AuditDossierSpecimen() {
       <div className="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-[#C9A45C]/15">
         <div>
           <p className="text-[11px] tracking-[0.2em] text-[#C9A45C] font-medium">
-            Confidential Dossier Specimen
+            Audit Dossier Specimen
           </p>
           <p className="font-serif text-lg text-[#F4F1EA] mt-0.5">
             Illustrative Before &amp; After Refinement

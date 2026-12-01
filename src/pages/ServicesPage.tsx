@@ -32,7 +32,7 @@ export function ServicesPage({ onNavigate }: ServicesPageProps) {
               Three lenses. One standard.
             </h1>
             <p className="text-lg text-[#A8A296] leading-relaxed">
-              Every audit is independent, confidential and delivered with fixes your team can use
+              Every audit is independent, discreet and delivered with fixes your team can use
               the very next day.
             </p>
           </motion.div>

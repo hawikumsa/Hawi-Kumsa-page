@@ -1,10 +1,10 @@
 export type PageRoute = '/' | '/about' | '/services' | '/process' | '/faq' | '/contact';
 
 export type SectorOption =
-  | 'Luxury Hotels & Resorts'
-  | 'Fine Dining'
-  | 'Premium Real Estate'
-  | 'Serviced Residences'
+  | 'Restaurants & Cafés'
+  | 'Boutique Hotels'
+  | 'Real Estate'
+  | 'Clinics & Services'
   | 'Other';
 
 export interface NavigateOptions {

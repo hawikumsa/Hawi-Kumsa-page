@@ -41,7 +41,7 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
           <div className="lg:col-span-5 space-y-4">
             <SectionKicker>Why we exist</SectionKicker>
             <h2 className="font-serif text-3xl sm:text-4xl text-[#F4F1EA] leading-tight">
-              Luxury spaces deserve luxury execution.
+              Great spaces deserve great execution.
             </h2>
           </div>
           <div className="lg:col-span-7 space-y-5 text-base sm:text-lg text-[#A8A296] leading-relaxed">
@@ -196,17 +196,17 @@ export function AboutPage({ onNavigate }: AboutPageProps) {
       {/* CTA Banner */}
       <section className="py-20 sm:py-24">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
-          <SectionKicker centered>Confidential consultation</SectionKicker>
+          <SectionKicker centered>Intro call</SectionKicker>
           <h2 className="font-serif text-3xl sm:text-4xl lg:text-5xl text-[#F4F1EA]">
             Let’s begin with a conversation
           </h2>
           <p className="text-base sm:text-lg text-[#A8A296] leading-relaxed">
-            A brief, confidential 10-minute introductory call to see whether an audit would add real
+            A brief 10-minute introductory call to see whether an audit would add real
             value.
           </p>
           <div className="pt-2">
             <PrimaryButton onClick={() => onNavigate('/contact')}>
-              Book a confidential call
+              Book a 10-min intro call
             </PrimaryButton>
           </div>
         </div>

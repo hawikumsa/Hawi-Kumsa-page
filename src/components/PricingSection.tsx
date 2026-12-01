@@ -1,7 +1,7 @@
 import { Check, ShieldCheck } from 'lucide-react';
-import { DIAGNOSTIC_FEATURES, ENGAGEMENT_TIERS } from '../data/content';
+import { ENGAGEMENT_TIERS } from '../data/content';
 import type { NavigateOptions, PageRoute } from '../types/navigation';
-import { DiamondDivider, PrimaryButton, SecondaryButton, SectionKicker } from './Ornaments';
+import { PrimaryButton, SecondaryButton, SectionKicker } from './Ornaments';
 
 interface PricingSectionProps {
   onNavigate: (route: PageRoute, options?: NavigateOptions) => void;
@@ -18,7 +18,7 @@ export function PricingSection({ onNavigate }: PricingSectionProps) {
             Choose your starting point.
           </h2>
           <p className="text-base text-[#A8A296] leading-relaxed">
-            Three pilot options, each tailored after a confidential introductory call. Your exact
+            Three pilot options, each tailored after a short introductory call. Your exact
             scope and rate are always confirmed before work begins.
           </p>
         </div>
@@ -94,7 +94,7 @@ export function PricingSection({ onNavigate }: PricingSectionProps) {
                       }
                       className="w-full"
                     >
-                      Book a confidential call
+                      Book a 10-min intro call
                     </PrimaryButton>
                   ) : (
                     <SecondaryButton
@@ -106,7 +106,7 @@ export function PricingSection({ onNavigate }: PricingSectionProps) {
                       }
                       className="w-full"
                     >
-                      Book a confidential call
+                      Book a 10-min intro call
                     </SecondaryButton>
                   )}
                 </div>
@@ -115,70 +115,25 @@ export function PricingSection({ onNavigate }: PricingSectionProps) {
           })}
         </div>
 
+        {/* Ten-Fix Promise */}
+        <div className="mt-8 flex flex-col sm:flex-row sm:items-center justify-center gap-3 sm:gap-4 bg-[#121215] border border-[#C9A45C]/25 rounded-sm px-6 py-5 text-center sm:text-left">
+          <div className="flex items-center justify-center gap-2.5 shrink-0">
+            <ShieldCheck className="w-5 h-5 text-[#C9A45C] shrink-0" aria-hidden="true" />
+            <h3 className="font-serif text-xl text-[#F4F1EA]">Our ten-fix promise</h3>
+          </div>
+          <span aria-hidden="true" className="hidden sm:block h-6 w-px bg-[#C9A45C]/25" />
+          <p className="text-sm sm:text-base text-[#A8A296] leading-relaxed">
+            If your dossier doesn’t surface at least{' '}
+            <span className="text-[#F4F1EA] font-medium tabular-nums">10</span> actionable fixes,
+            you don’t pay.
+          </p>
+        </div>
+
         {/* Capacity Note */}
-        <p className="mt-8 text-center text-sm text-[#C9A45C] tracking-wide">
+        <p className="mt-6 text-center text-sm text-[#C9A45C] tracking-wide">
           Only <span className="tabular-nums font-medium">3</span> audit slots are available each
           month.
         </p>
-
-        <DiamondDivider className="my-16" />
-
-        {/* The Diagnostic: 360° Touchpoint Audit + Ten-Fix Promise */}
-        <div className="bg-[#121215] border border-[#C9A45C]/25 rounded-sm p-7 sm:p-10 lg:p-12">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-7 space-y-5">
-              <div className="flex flex-wrap items-center gap-3 text-xs tracking-[0.16em] text-[#C9A45C]">
-                <span>The diagnostic</span>
-                <span aria-hidden="true">·</span>
-                <span className="text-[#A8A296]">Custom scope · Fully confidential</span>
-              </div>
-
-              <h3 className="font-serif text-3xl sm:text-4xl text-[#F4F1EA]">
-                360° Touchpoint Audit
-              </h3>
-
-              <p className="text-base text-[#A8A296] leading-relaxed max-w-2xl">
-                A comprehensive, confidential evaluation of your written, digital, and on-site
-                guest experience, delivered with ready-to-execute fixes.
-              </p>
-
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-                {DIAGNOSTIC_FEATURES.map((item) => (
-                  <li key={item} className="flex items-start gap-2.5 text-sm text-[#F4F1EA]">
-                    <Check
-                      className="w-4 h-4 text-[#C9A45C] shrink-0 mt-0.5"
-                      aria-hidden="true"
-                    />
-                    <span>{item}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="lg:col-span-5 bg-[#0B0B0C] border border-[#C9A45C]/30 rounded-sm p-6 sm:p-8 space-y-5">
-              <div className="flex items-center gap-2.5 text-[#C9A45C]">
-                <ShieldCheck className="w-5 h-5 shrink-0" aria-hidden="true" />
-                <h4 className="font-serif text-2xl text-[#F4F1EA]">Our ten-fix promise</h4>
-              </div>
-              <p className="text-sm sm:text-base text-[#A8A296] leading-relaxed">
-                If your dossier doesn’t surface at least{' '}
-                <span className="text-[#F4F1EA] font-medium tabular-nums">10</span> actionable
-                fixes, you don’t pay.
-              </p>
-              <PrimaryButton
-                onClick={() =>
-                  onNavigate('/contact', {
-                    improvementArea: 'Complete 360° brand & experience audit',
-                    tierInterest: '360° Touchpoint Audit',
-                  })
-                }
-                className="w-full"
-              >
-                Request a full audit
-              </PrimaryButton>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
   );

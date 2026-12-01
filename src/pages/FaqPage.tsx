@@ -109,11 +109,11 @@ export function FaqPage({ onNavigate }: FaqPageProps) {
                 Have a specific question about your property or venue?
               </h3>
               <p className="text-sm text-[#A8A296]">
-                A brief, confidential 10-minute introductory conversation is always our first step.
+                A brief, friendly 10-minute introductory conversation is always our first step.
               </p>
             </div>
             <PrimaryButton onClick={() => onNavigate('/contact')}>
-              Book a confidential call
+              Book a 10-min intro call
             </PrimaryButton>
           </div>
         </div>
