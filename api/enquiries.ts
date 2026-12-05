@@ -1,5 +1,5 @@
-import { notifyLead, saveLead, validateEnquiry } from '../lib/leads';
-import type { Lead } from '../lib/leads';
+import { notifyLead, saveLead, validateEnquiry } from '../lib/leads.js';
+import type { Lead } from '../lib/leads.js';
 
 interface VercelRequestLike {
   method?: string;

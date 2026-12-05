@@ -4,8 +4,8 @@ import {
   leadsKeyConfigured,
   listLeads,
   setLeadStatus,
-} from '../lib/leads';
-import type { Lead } from '../lib/leads';
+} from '../lib/leads.js';
+import type { Lead } from '../lib/leads.js';
 
 interface RequestLike {
   method?: string;
