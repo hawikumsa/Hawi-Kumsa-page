@@ -1,4 +1,11 @@
-export type PageRoute = '/' | '/about' | '/services' | '/process' | '/faq' | '/contact';
+export type PageRoute =
+  | '/'
+  | '/about'
+  | '/services'
+  | '/process'
+  | '/faq'
+  | '/contact'
+  | '/leads';
 
 export type SectorOption =
   | 'Restaurants & Cafés'

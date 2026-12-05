@@ -1,35 +1,53 @@
-import crypto from 'node:crypto';
+import { notifyLead, saveLead, validateEnquiry } from '../lib/leads';
+import type { Lead } from '../lib/leads';
 
 interface VercelRequestLike {
   method?: string;
   body?: unknown;
+  headers?: Record<string, string | string[] | undefined>;
 }
 
 interface VercelResponseLike {
   status: (code: number) => VercelResponseLike;
   json: (data: unknown) => void;
+  setHeader?: (name: string, value: string) => void;
 }
 
-const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+function parseBody(body: unknown): Record<string, unknown> {
+  if (typeof body === 'string') {
+    try {
+      return JSON.parse(body) as Record<string, unknown>;
+    } catch {
+      return {};
+    }
+  }
+  if (body && typeof body === 'object') return body as Record<string, unknown>;
+  return {};
+}
 
-export default function handler(req: VercelRequestLike, res: VercelResponseLike): void {
+function headerValue(
+  headers: VercelRequestLike['headers'],
+  name: string
+): string | undefined {
+  if (!headers) return undefined;
+  const value = headers[name];
+  return Array.isArray(value) ? value[0] : value;
+}
+
+export default async function handler(
+  req: VercelRequestLike,
+  res: VercelResponseLike
+): Promise<void> {
+  res.setHeader?.('Cache-Control', 'no-store');
+
   if (req.method !== 'POST') {
     res.status(405).json({ ok: false, error: 'Method not allowed' });
     return;
   }
 
-  let parsedBody: Record<string, unknown> = {};
-  if (typeof req.body === 'string') {
-    try {
-      parsedBody = JSON.parse(req.body) as Record<string, unknown>;
-    } catch {
-      parsedBody = {};
-    }
-  } else if (req.body && typeof req.body === 'object') {
-    parsedBody = req.body as Record<string, unknown>;
-  }
+  const body = parseBody(req.body);
 
-  const honeypot = typeof parsedBody.website === 'string' ? parsedBody.website.trim() : '';
+  const honeypot = typeof body.website === 'string' ? body.website.trim() : '';
   if (honeypot.length > 0) {
     res.status(200).json({
       ok: true,
@@ -39,50 +57,36 @@ export default function handler(req: VercelRequestLike, res: VercelResponseLike)
     return;
   }
 
-  const name = typeof parsedBody.name === 'string' ? parsedBody.name.trim() : '';
-  const organisation =
-    typeof parsedBody.organisation === 'string' ? parsedBody.organisation.trim() : '';
-  const email = typeof parsedBody.email === 'string' ? parsedBody.email.trim() : '';
-  const phone = typeof parsedBody.phone === 'string' ? parsedBody.phone.trim() : '';
-  const sector = typeof parsedBody.sector === 'string' ? parsedBody.sector.trim() : '';
-  const improvementArea =
-    typeof parsedBody.improvementArea === 'string' ? parsedBody.improvementArea.trim() : '';
-
-  const fieldErrors: Record<string, string> = {};
-  if (name.length < 2) {
-    fieldErrors.name = 'Please enter your full name.';
-  }
-  if (organisation.length < 2) {
-    fieldErrors.organisation = 'Please enter your business or organisation name.';
-  }
-  if (!EMAIL_RE.test(email)) {
-    fieldErrors.email = 'Please provide a valid email address.';
-  }
-  if (phone.replace(/[^\d+]/g, '').length < 7) {
-    fieldErrors.phone = 'Please enter a valid phone or WhatsApp number.';
-  }
-  if (!sector) {
-    fieldErrors.sector = 'Please select your business sector.';
-  }
-  if (!improvementArea) {
-    fieldErrors.improvementArea = 'Please select what you would like to improve.';
+  const source: Lead['source'] = headerValue(req.headers, 'x-lead-source') === 'test' ? 'test' : 'web';
+  const outcome = validateEnquiry(body, source);
+  if (!outcome.ok) {
+    res.status(400).json({ ok: false, error: outcome.error, fieldErrors: outcome.fieldErrors });
+    return;
   }
 
-  if (Object.keys(fieldErrors).length > 0) {
-    res.status(400).json({
+  const lead = outcome.lead;
+
+  let stored = true;
+  try {
+    await saveLead(lead);
+  } catch {
+    stored = false;
+  }
+
+  // Alerting still runs when storage fails, so a lead can survive a Blob outage.
+  const alert = await notifyLead(lead);
+
+  if (!stored && alert !== 'sent') {
+    res.status(503).json({
       ok: false,
-      error: 'Please review the highlighted fields before submitting.',
-      fieldErrors,
+      error: 'We could not record your enquiry. Please try again, or reach us by email or WhatsApp.',
     });
     return;
   }
 
-  const referenceId = `LE-${crypto.randomBytes(3).toString('hex').toUpperCase()}`;
-  const receivedAt = new Date().toISOString();
-
   res.status(201).json({
     ok: true,
-    referenceId,
-    receivedAt,
+    referenceId: lead.id,
+    receivedAt: lead.submittedAt,
   });
 }

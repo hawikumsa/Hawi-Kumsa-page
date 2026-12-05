@@ -7,6 +7,7 @@ import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { FaqPage } from './pages/FaqPage';
 import { HomePage } from './pages/HomePage';
+import { LeadsPage } from './pages/LeadsPage';
 import { ProcessPage } from './pages/ProcessPage';
 import { ServicesPage } from './pages/ServicesPage';
 import type { NavigateOptions, PageRoute } from './types/navigation';
@@ -18,6 +19,7 @@ const VALID_ROUTES = new Set<PageRoute>([
   '/process',
   '/faq',
   '/contact',
+  '/leads',
 ]);
 
 function normalizePathname(pathname: string): PageRoute {
@@ -73,6 +75,7 @@ export default function App() {
               {route === '/process' && <ProcessPage onNavigate={handleNavigate} />}
               {route === '/faq' && <FaqPage onNavigate={handleNavigate} />}
               {route === '/contact' && <ContactPage initialOptions={contactOptions} />}
+              {route === '/leads' && <LeadsPage />}
             </motion.div>
           </AnimatePresence>
         </main>
