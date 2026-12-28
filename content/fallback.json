@@ -1,0 +1,193 @@
+{
+  "draft": true,
+  "note": "Fixed fallback narrative. Draft until Hawi approves it (C12). It uses only numbers supplied by the server and contains no claims about results. Tokens {person}, {people} and {outcome_*} are replaced with the sector vocabulary.",
+  "pillar_sentences": {
+    "one_clear_story": {
+      "low": "Your name, category and promises are not yet saying the same thing in every place a {person} looks.",
+      "mid": "The story is mostly consistent, but at least one profile or page still tells a different version.",
+      "high": "A {person} meets the same business, described the same way, wherever they look."
+    },
+    "online_first_impression": {
+      "low": "A first-time {person} has to work to find the address, the price and the next step.",
+      "mid": "The essentials are present, though a {person} may still need more than one page to assemble them.",
+      "high": "The address, the price and the way to book are easy to find on the first visit."
+    },
+    "reviews_reputation": {
+      "low": "Recent reviews are thin or unanswered, so a careful {person} has little to go on.",
+      "mid": "Reviews are being collected, but replies and recent activity are not yet steady.",
+      "high": "Recent reviews are answered, and the public record gives a {person} confidence."
+    },
+    "pricing_bookings": {
+      "low": "Prices and the path to booking are not clear enough for a {person} to compare and commit.",
+      "mid": "A {person} can usually book, but the price or the currency may change along the way.",
+      "high": "The price, the currency and the path to booking agree from first look to confirmation."
+    },
+    "food_menu": {
+      "low": "What you offer is hard to find or out of date, and a {person} cannot settle on a price or a choice.",
+      "mid": "The offer works in places, but prices, duplicates or essential detail still vary.",
+      "high": "What you offer is current, priced in one currency and clear about what is included."
+    },
+    "guest_experience": {
+      "low": "The service a {person} receives depends too much on who is on shift.",
+      "mid": "The experience is good in parts, but the routine is not yet followed by every shift.",
+      "high": "The arrival, the service and the recovery follow a routine that every shift knows."
+    },
+    "team_ownership": {
+      "low": "No single person clearly owns the offer details, the events calendar and the website wording.",
+      "mid": "Ownership exists, but it is not written down or not yet consistent across the team.",
+      "high": "Named owners hold the key pieces, and the team knows who decides what."
+    },
+    "systems_numbers": {
+      "low": "The numbers a customer-facing business needs are not yet available quickly or in one place.",
+      "mid": "Some numbers are kept, but pulling them together still takes longer than it should.",
+      "high": "The key numbers, booking sources and contacts can be produced quickly from one system."
+    }
+  },
+  "guest_reasons": {
+    "international_visitor": "This {person} compares several places before choosing. Clear prices, recent reviews and a path to booking that works on a phone decide the shortlist. The weakest areas in your score are where this {person} is most likely to hesitate.",
+    "diaspora_family": "This {person} is often booking for a group and needs certainty more than novelty. A clear address, a named contact and a straightforward price matter more than decoration. Small inconsistencies read as risk when the booking is for family.",
+    "expat_resident": "This {person} is looking for a place that works repeatedly: a first visit that makes the second one easy. Consistency matters more than a first impression. A gap in one visit becomes the reason to try somewhere else next time.",
+    "business_or_event_buyer": "This {person} is spending a budget and answering to someone else. Written details, a named owner and a confirmation that matches the conversation are the deciding factors. An unanswered question is a reason to stop.",
+    "local_leisure_guest": "This {person} often decides from a phone, in a short window, between other commitments. Photos, a clear offer with prices and a quick reply carry the decision. Friction at the last step is usually enough to lose the enquiry."
+  },
+  "burning_issues": {
+    "one_clear_story": [
+      {
+        "what": "Your business is described in more than one way across the pages and profiles a {person} can see.",
+        "why_guests_care": "A {person} cannot tell which version is true, so they hesitate or compare you with a clearer competitor.",
+        "action_this_month": "Write one sentence that states your name, category, location and price position, then use it everywhere."
+      },
+      {
+        "what": "The name, category or location changes between profiles, which makes the business look smaller than it is.",
+        "why_guests_care": "Careful {people} read inconsistency as a warning, especially when they are booking from another country.",
+        "action_this_month": "Update every public profile to the same name, category and address this week."
+      },
+      {
+        "what": "Your promises differ from page to page, so the {person} has to assemble the real offer themselves.",
+        "why_guests_care": "The {person} wanted a simple answer and received a puzzle.",
+        "action_this_month": "Choose the three promises you want to be known for, and remove the others."
+      }
+    ],
+    "online_first_impression": [
+      {
+        "what": "The address, map and contact route take more than a few seconds to find.",
+        "why_guests_care": "Most {people} decide before they call, and a missing detail sends them to a competitor's page.",
+        "action_this_month": "Put the address, a map link and a WhatsApp button in the first screen of the site."
+      },
+      {
+        "what": "Prices appear in more than one currency or format across the site.",
+        "why_guests_care": "A price that changes format is a price the {person} cannot trust.",
+        "action_this_month": "Choose one display currency and one format, and apply it to every price."
+      },
+      {
+        "what": "The first page shows atmosphere but not the practical facts a {person} needs.",
+        "why_guests_care": "A {person} who cannot tell what the place is will keep looking.",
+        "action_this_month": "Add the category, the location and the starting price above the first scroll."
+      }
+    ],
+    "reviews_reputation": [
+      {
+        "what": "Recent reviews are few, or the public listings are incomplete.",
+        "why_guests_care": "A {person} reads the public record as the closest thing to a promise.",
+        "action_this_month": "Claim the main listings, complete every field and ask five recent {people} for a review."
+      },
+      {
+        "what": "Reviews are not being answered, including the ones that raise a real problem.",
+        "why_guests_care": "An unanswered complaint tells the next {person} that nobody is listening.",
+        "action_this_month": "Reply to every review from the last 90 days, starting with the critical ones."
+      },
+      {
+        "what": "The public record does not reflect the service you actually provide.",
+        "why_guests_care": "The {person} has no reason to believe the better version exists.",
+        "action_this_month": "Add a short, specific reply to the three most recent reviews this week."
+      }
+    ],
+    "pricing_bookings": [
+      {
+        "what": "The price and what it includes are not clear before the {person} commits.",
+        "why_guests_care": "A {person} who cannot calculate the total will compare on price alone, or leave.",
+        "action_this_month": "Publish one price for each main type of {person}, with what it includes."
+      },
+      {
+        "what": "The booking path changes the price or the currency between the page and the confirmation.",
+        "why_guests_care": "The {person} feels the ground move at the moment of payment.",
+        "action_this_month": "Test the booking path on a phone and fix every point where the total changes."
+      },
+      {
+        "what": "Direct bookings are not measured, so the value of the channel is invisible.",
+        "why_guests_care": "The {person} experiences the result: fewer direct options and slower answers.",
+        "action_this_month": "Add one question to the booking form that records how the {person} found you."
+      }
+    ],
+    "food_menu": [
+      {
+        "what": "What you offer is hard to find, out of date or priced in more than one currency.",
+        "why_guests_care": "A {person} decides from the offer alone, often before visiting.",
+        "action_this_month": "Publish one current offer, with prices and the essential detail, on the website and the main listings."
+      },
+      {
+        "what": "The same item appears at different prices in different places.",
+        "why_guests_care": "The {person} starts to check every other price on the bill.",
+        "action_this_month": "Reconcile the printed and online prices to one list."
+      },
+      {
+        "what": "Essential detail, such as what is included or what to avoid, is missing or unclear.",
+        "why_guests_care": "A {person} with a specific need cannot safely say yes.",
+        "action_this_month": "Add the essential detail to every item and train one person to keep the list current."
+      }
+    ],
+    "guest_experience": [
+      {
+        "what": "The service routine is not written down, so each shift delivers a different version.",
+        "why_guests_care": "The {person} remembers the one shift that did not follow the pattern.",
+        "action_this_month": "Write the arrival routine on one page and walk every shift through it."
+      },
+      {
+        "what": "Complaints are handled informally and not recorded for the next shift.",
+        "why_guests_care": "A complaint left overnight is the one the {person} writes about.",
+        "action_this_month": "Start a complaint log with one owner, one time and one follow-up."
+      },
+      {
+        "what": "The welcome is strong but the handover between people is weak.",
+        "why_guests_care": "The {person} has to repeat their request, which feels like being forgotten.",
+        "action_this_month": "Add a written handover note to the start and end of every shift."
+      }
+    ],
+    "team_ownership": [
+      {
+        "what": "No named person owns the offer details, the events calendar and the website wording.",
+        "why_guests_care": "When nobody owns them, the {person} meets three different versions of the business.",
+        "action_this_month": "Name one owner for each of the three, in writing, this week."
+      },
+      {
+        "what": "Requests are passed between people without a named owner.",
+        "why_guests_care": "The {person} repeats the story and starts to doubt the answer.",
+        "action_this_month": "End every message to a {person} with a name and the time the next reply will arrive."
+      },
+      {
+        "what": "The team has not had a service refresher recently.",
+        "why_guests_care": "Standards fade quietly, and the {person} notices the difference before the owner does.",
+        "action_this_month": "Book one short service session and cover the five standards in it."
+      }
+    ],
+    "systems_numbers": [
+      {
+        "what": "Last month's key numbers and booking sources cannot be produced quickly.",
+        "why_guests_care": "The {person} feels the result through slower answers and offers that do not fit.",
+        "action_this_month": "Build one page that shows last month's key numbers and booking sources."
+      },
+      {
+        "what": "Customer and client contacts are spread across spreadsheets and phones.",
+        "why_guests_care": "Repeat {people} are not recognised, and the welcome starts from zero.",
+        "action_this_month": "Move every contact into one system and remove the duplicates."
+      },
+      {
+        "what": "Confirmations and reminders are sent from different places.",
+        "why_guests_care": "The {person} receives two versions of the same booking and trusts neither.",
+        "action_this_month": "Choose one confirmation template and one sender for every booking."
+      }
+    ]
+  },
+  "impact_summary": "Of 100 simulated {people}, {never_heard} {outcome_never_heard}. {heard_not_booked} {outcome_heard_not_booked}. {booked_happy} {outcome_booked_happy}, and {booked_unhappy} {outcome_booked_unhappy}.",
+  "next_step_text": "A full assessment looks at the same eight areas in person, scores them and gives you the written report in seven working days."
+}

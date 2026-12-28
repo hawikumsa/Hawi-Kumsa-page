@@ -1,0 +1,23 @@
+{
+  "note": "Consent gating: a reference renders only when consent_recorded_on is set. A quote renders only when quote is set. A link renders only when link_approved is true. Names below are not published until consent is on file.",
+  "references": [
+    {
+      "name": "Solomon Tigabu",
+      "role": "Founder",
+      "company": "CapKit Global Technologies",
+      "consent_recorded_on": null,
+      "quote": null,
+      "link": null,
+      "link_approved": false
+    },
+    {
+      "name": "Bereket Mesfin",
+      "role": "Founder",
+      "company": "Fanaye Technologies",
+      "consent_recorded_on": null,
+      "quote": null,
+      "link": null,
+      "link_approved": false
+    }
+  ]
+}

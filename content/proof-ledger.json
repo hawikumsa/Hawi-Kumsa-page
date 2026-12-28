@@ -1,0 +1,311 @@
+{
+  "status": "published",
+  "audited_on": "2026-12-05",
+  "standard": "Tier 02 standard",
+  "note": "This ledger is transcribed word for word from the self-audit of lucidelegance.et carried out on 5 December 2026, and each status is updated here as the work lands.",
+  "tally": {
+    "total": 27,
+    "closed": 1,
+    "met": 1,
+    "scheduled": 25
+  },
+  "findings": [
+    {
+      "id": 1,
+      "standard": "response",
+      "severity": "Critical",
+      "observed": "No response-time promise exists on any route. A visitor sending an enquiry has no basis to expect an answer at all.",
+      "where": "/contact, rendered 5 Dec; grep of all source strings",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 2,
+      "standard": "clarity",
+      "severity": "High",
+      "observed": "The H1 names two abstractions and no category. The five-second test on a phone returns “a dark, well-typeset page about clarity”.",
+      "where": "/, hero, rendered 5 Dec",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 3,
+      "standard": "clarity",
+      "severity": "High",
+      "observed": "No price appears above the fold on any route. Three tiers, which is this market’s genuine differentiator, are reachable only by scrolling to the pricing section.",
+      "where": "/, src/components/PricingSection.tsx",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 4,
+      "standard": "response",
+      "severity": "High",
+      "observed": "WhatsApp is presented as a contact detail, fourth in a side panel, rather than as the fastest route. In Addis this is where the enquiry actually arrives.",
+      "where": "src/pages/ContactPage.tsx, direct-access panel",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 5,
+      "standard": "recovery",
+      "severity": "High",
+      "observed": "A link forwarded to a colleague renders as a bare URL: no og:image, no og:description beyond the meta tag, no og:url. The referral channel this market runs on carries nothing.",
+      "where": "served HTML, 5 Dec",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 6,
+      "standard": "continuity",
+      "severity": "High",
+      "observed": "A link to /pricing or any mistyped path returns HTTP 200 and the homepage. The site confirms to a visitor that they have arrived somewhere real when they have not.",
+      "where": "vercel.json catch-all rewrite; curl 5 Dec",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 7,
+      "standard": "response",
+      "severity": "High",
+      "observed": "No booking mechanism, no slots, no calendar. The intention created by the page has nowhere to be stored except the visitor’s memory.",
+      "where": "/contact",
+      "owner": "Founder",
+      "week": "3",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 8,
+      "standard": "clarity",
+      "severity": "High",
+      "observed": "Six mandatory fields (name, organisation, email, phone, sector, improvement area) before a ten-minute call.",
+      "where": "src/pages/ContactPage.tsx",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 9,
+      "standard": "recovery",
+      "severity": "High",
+      "observed": "No privacy notice and no retention statement, while the form collects both direct identifiers and free text about the visitor’s business. For a firm whose product is confidentiality, this is the finding that would lose the embassy.",
+      "where": "grep of all routes",
+      "owner": "Founder",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 10,
+      "standard": "response",
+      "severity": "High",
+      "observed": "Three American words in four published lines: Prioritized fixes inside the Tier 01 bullet, Audit Dossier organized by priority in FAQ 04, Every inquiry, visit and finding in the Discretion principle, Your inquiry is private under the submit button.",
+      "where": "src/data/content.ts:187,226,263; src/pages/ContactPage.tsx:525",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 11,
+      "standard": "clarity",
+      "severity": "High",
+      "observed": "Amharic is claimed on seven source lines, indexed at index.html:9 and :14, Footer.tsx:40, AboutPage.tsx:93, :115, :117, :157, and delivered zero times. No Amharic page, script, sample or offer exists.",
+      "where": "grep of all source, 5 Dec",
+      "owner": "Founder",
+      "week": "4",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 12,
+      "standard": "closing",
+      "severity": "High",
+      "observed": "The founder is named twice and shown nowhere: Hawi Kumsa appears at AboutPage.tsx:84 and :127, and there is no photograph, no profile, no institutional link and no entity name attached to it. A name a buyer cannot check is a claim rather than a verification.",
+      "where": "src/pages/AboutPage.tsx:84,127",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 13,
+      "standard": "closing",
+      "severity": "High",
+      "observed": "No verification path of any kind: no profile, no institutional link, no published work, no reference request, no entity name. The credentials are the strongest asset on the site and every one of them is unverifiable.",
+      "where": "src/pages/AboutPage.tsx",
+      "owner": "Founder",
+      "week": "3",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 14,
+      "standard": "clarity",
+      "severity": "High",
+      "observed": "Zero imagery on every route (document.images.length === 0): no portrait, no texture, no diagram, no dossier page shown as paper.",
+      "where": "browser, all six routes, 5 Dec",
+      "owner": "Founder",
+      "week": "4",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 15,
+      "standard": "recovery",
+      "severity": "Medium",
+      "observed": "No 404 page. A visitor who mistypes a path is delivered to the homepage with no explanation and no route back to what they wanted.",
+      "where": "curl 5 Dec",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 16,
+      "standard": "continuity",
+      "severity": "Medium",
+      "observed": "One <title> is shared by all six routes and never updates on navigation, so a tab bar full of this site’s pages is unreadable and a screenshot sent to a colleague identifies nothing.",
+      "where": "index.html; src/App.tsx",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 17,
+      "standard": "continuity",
+      "severity": "High",
+      "observed": "No sample dossier exists, while the site’s entire proof claim rests on a four-tab widget. The one artefact that could carry belief is not a page.",
+      "where": "browser 5 Dec",
+      "owner": "Founder",
+      "week": "3",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 18,
+      "standard": "clarity",
+      "severity": "Medium",
+      "observed": "/process states a seven-day method and never says what the client has to provide. The unanswered question is how much of my week does this take.",
+      "where": "src/pages/ProcessPage.tsx",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 19,
+      "standard": "continuity",
+      "severity": "Medium",
+      "observed": "No robots.txt exists at all: the catch-all rewrite serves the homepage instead, so nothing tells a crawler which routes are private and a request for a rules file returns a 200 page.",
+      "where": "vercel.json, curl 5 Dec",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 20,
+      "standard": "response",
+      "severity": "Critical",
+      "observed": "No first reply exists to instrument, because until 5 December form submissions were not persisted anywhere: the deployed site had no API route behind the submit handler.",
+      "where": "server routes, src/; verified 5 Dec",
+      "owner": "Founder",
+      "week": "1",
+      "status": "closed",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 21,
+      "standard": "recovery",
+      "severity": "Medium",
+      "observed": "No way to have a submission removed, and no statement of where submissions are held.",
+      "where": "src/pages/ContactPage.tsx success copy",
+      "owner": "Founder",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 22,
+      "standard": "clarity",
+      "severity": "Low",
+      "observed": "Every findings card renders its full observation sentence as a heading, so the page has no scannable headings — four sentences where four labels should be.",
+      "where": "rendered AX tree",
+      "owner": "Founder",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 23,
+      "standard": "response",
+      "severity": "—",
+      "observed": "Tier buttons prefill the contact form correctly today. Verified working on 5 December. Met, with a condition: the prefill is a name match, so it breaks the moment the tier labels change, and the redesign must carry the three tier names through unchanged or this row becomes a finding.",
+      "where": "/services → /contact, 5 Dec",
+      "owner": "—",
+      "week": "—",
+      "status": "met",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 24,
+      "standard": "continuity",
+      "severity": "Medium",
+      "observed": "The FAQ holds four items and none of them answers the question that decides a purchase in this market: who else sees my findings.",
+      "where": "src/data/content.ts FAQ_ITEMS",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 25,
+      "standard": "closing",
+      "severity": "High",
+      "observed": "Post-audit continuity is offered for one tier only, as a single bullet: A 90-day re-check of your priority improvements. No priced recheck or retainer exists for Tiers 01 and 02, so the recurring relationship is unreachable from two of three entries.",
+      "where": "src/data/content.ts:216",
+      "owner": "Founder",
+      "week": "1",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 26,
+      "standard": "recovery",
+      "severity": "Low",
+      "observed": "First paint is unstyled white on slow connections: the page background is set through a Tailwind utility on the body element with no inline critical CSS, and the web-font stylesheet is render-blocking.",
+      "where": "index.html:25",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    },
+    {
+      "id": 27,
+      "standard": "recovery",
+      "severity": "Medium",
+      "observed": "A bot is thanked like a guest. The honeypot path answers a machine submission with HTTP 200 and a real-looking reference, and no throttle limits repeats, so the one person who reads every enquiry cannot tell which entries are people. The name of the field that catches it is deliberately not published here: a security detail is not a portfolio piece.",
+      "where": "api/enquiries.ts:50-54, lib/leads.ts",
+      "owner": "Developer",
+      "week": "2",
+      "status": "scheduled",
+      "date": "2026-12-05"
+    }
+  ]
+}
