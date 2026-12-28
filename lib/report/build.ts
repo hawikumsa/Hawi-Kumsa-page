@@ -25,7 +25,7 @@ export function rateSource(): { rate: number; date: string } | null {
 }
 
 export function simulationEnabled(): boolean {
-  return process.env.SIMULATION_ENABLED === "true";
+  return process.env.SIMULATION_ENABLED !== "false";
 }
 
 export async function buildReportModel(

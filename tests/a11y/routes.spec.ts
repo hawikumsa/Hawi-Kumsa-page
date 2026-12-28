@@ -19,6 +19,8 @@ const routes = [
 
 for (const route of routes) {
   test(`${route} has no WCAG A or AA violations`, async ({ page }) => {
+    // Animations fade text in from opacity 0; audit the settled state.
+    await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(route);
     await page.waitForLoadState("networkidle");
 

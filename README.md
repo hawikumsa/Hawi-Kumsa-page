@@ -54,7 +54,7 @@ Copy `.env.example` to `.env.local` (never commit `.env.local` or any real key).
 | `CRON_SECRET` | Retention cleanup endpoint | Bearer secret for `/api/cron/retention` |
 | `RETENTION_DAYS` | Retention cleanup window | Days to retain records (defaults to `365`) |
 | `IP_HASH_SALT` | Rate-limit IP hashing | Secret salt for hashing client IPs |
-| `SIMULATION_ENABLED` | Self-Check impact simulation | Set to `true` to enable the simulated impact view |
+| `SIMULATION_ENABLED` | Self-Check impact simulation | Enabled unless set to `false` |
 
 #### Setting up Google Gemini (AI narratives)
 
@@ -111,7 +111,7 @@ required: every integration degrades gracefully when its key is absent.
    connected, which triggers a production deployment).
 2. Add the server variables from `.env.example` under Project Settings →
    Environment Variables (Production and Preview). At minimum for a live
-   Self-Check: `SIMULATION_ENABLED=true`, `IP_HASH_SALT`, `CRON_SECRET`. For
+   Self-Check: `IP_HASH_SALT`, `CRON_SECRET`. For
    stored leads, AI narratives and emailed reports, also set `DATABASE_URL`,
    `LEAD_VIEWER_TOKEN`, `GEMINI_API_KEY`, `GEMINI_MODEL`, `RESEND_API_KEY`,
    `EMAIL_FROM`, `LEAD_ALERT_TO`, `TURNSTILE_SECRET_KEY`,

@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { headers } from "next/headers";
 import { IBM_Plex_Mono, Instrument_Sans, Instrument_Serif } from "next/font/google";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -54,9 +55,14 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
+  // Rendering must be dynamic so the per-request CSP nonce from proxy.ts is
+  // stamped on the script tags; prerendered HTML has no nonce and strict-dynamic
+  // then blocks every script.
+  await headers();
+
   return (
     <html
       lang="en-GB"

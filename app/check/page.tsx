@@ -9,6 +9,6 @@ export const metadata: Metadata = {
 
 export default function CheckPage() {
   return (
-    <CheckFlow simulationEnabled={process.env.SIMULATION_ENABLED === "true"} />
+    <CheckFlow simulationEnabled={process.env.SIMULATION_ENABLED !== "false"} />
   );
 }
