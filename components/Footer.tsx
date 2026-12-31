@@ -14,9 +14,9 @@ export function Footer() {
               <span className="sr-only">Home</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted">
-              {site.identityLine} Research-led advisory for organisations, public-facing
-              initiatives and brand-led programmes, and a seven-day external assessment for
-              single-site businesses in Addis Ababa. London standards, applied locally.
+              {site.identityLine} Seven-day assessments for single-site businesses in Addis Ababa,
+              and advisory for organisations, public-facing initiatives and brand-led programmes.
+              London standards, applied locally.
             </p>
           </div>
 

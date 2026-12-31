@@ -10,7 +10,7 @@ export function StudioPortrait({
   shape?: "tall" | "square";
 }) {
   const src =
-    shape === "square" ? "/portraits/hawi-studio-square.webp" : "/portraits/hawi-studio-1280.webp";
+    shape === "square" ? "/portraits/hawi-portrait-square.webp" : "/portraits/hawi-portrait-1280.webp";
 
   return (
     <figure
@@ -21,7 +21,7 @@ export function StudioPortrait({
       <Image
         src={src}
         sizes="(min-width: 1024px) 38vw, 90vw"
-        alt="Hawi Kumsa, founder of Lucid Elegance, in a studio portrait"
+        alt="Hawi Kumsa, founder of Lucid Elegance"
         fill
         priority={priority}
         className="object-cover"

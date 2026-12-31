@@ -7,7 +7,7 @@ import { faqPage } from "@/content/copy/faq";
 export const metadata: Metadata = {
   title: "FAQ",
   description:
-    "Answers for owners, directors and project leads in Addis Ababa — organisations, public-facing initiatives and brand-led programmes, and single-site businesses: how the advisory and the assessment work, how fees are set and what happens after.",
+    "Answers for owners, directors and project leads in Addis Ababa — single-site businesses, organisations, public-facing initiatives and brand-led programmes: how the assessment and advisory work, how fees are set and what happens after.",
 };
 
 const sectionEyebrows = ["01 · What it is", "02 · How it runs", "03 · Fees and next steps"];

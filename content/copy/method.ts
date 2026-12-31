@@ -2,7 +2,7 @@ export const methodPage = {
   eyebrow: "The method",
   heading: "One standard, applied two ways.",
   standfirst:
-    "The standards never change; only the tempo does. Advisory runs in four phases for organisations, public-facing initiatives and brand-led programmes. An assessment runs in seven working days for single-site businesses. Both end in a written plan with an owner and a date against each step.",
+    "The standards never change; only the tempo does. An assessment is measured in a seven-day week. An advisory engagement is measured in phases. Both end in a written plan with an owner and a date against each step.",
   standardsHeading: "The five standards",
   standardsIntro:
     "Every finding is tied to one of these. They are the behaviours a customer can feel, whether or not they can name them, in a hotel, a clinic, a restaurant, a sales office, an event venue or a public-facing programme.",
@@ -33,7 +33,7 @@ export const methodPage = {
   ],
   visitNote:
     "Visits are paid at point of sale, not comped. A free stay changes what I see, and it changes what a customer is told afterwards.",
-  advisoryHeading: "Four phases, audience first.",
+  advisoryHeading: "The advisory arc",
   advisoryIntro:
     "For an organisation, a public-facing initiative or a brand-led programme, the same standard runs through four phases. The work starts with the audience, not the creative.",
   advisoryPhases: [
@@ -44,18 +44,18 @@ export const methodPage = {
     },
     {
       step: "Phase two",
-      title: "Core brand narrative & messaging",
-      text: "Building one cohesive English and Amharic messaging playbook, tone of voice and creative brief, so every channel speaks with one voice.",
+      title: "Brand positioning & messaging",
+      text: "Positioning and message testing first, then one cohesive English and Amharic messaging playbook, tone of voice and creative brief, so every channel speaks with one voice.",
     },
     {
       step: "Phase three",
       title: "International communication standards",
-      text: "Elevating web, press, partner decks and showcase touchpoints so they hold up under international scrutiny.",
+      text: "Holding web, press, partner decks and showcase touchpoints to the standard an international audience expects.",
     },
     {
       step: "Phase four",
-      title: "Phased launch roadmap & handover",
-      text: "Sequencing rollout milestones, partner activations and measurable impact targets, then handing the roadmap over cleanly to your internal team.",
+      title: "Phased launch & showcase roadmap",
+      text: "Sequencing rollout milestones, partner activations and showcase moments, with a measure against each, then handing the roadmap over cleanly to your internal team.",
     },
   ],
   advisoryOutputs:

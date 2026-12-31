@@ -1,6 +1,6 @@
 export const storyIntro = {
-  eyebrow: "05 · Inside the assessment",
-  heading: "One stay. Six moments.",
+  eyebrow: "03 · The customer's walk",
+  heading: "One booking. Six moments.",
   standfirst:
     "An Illustrative Standard Specimen: one customer moving through a single-hotel stay, built to show the standard rather than to report a business. The same six moments run through a clinic enquiry, a property viewing, a table booking and an event enquiry, and the same discipline runs through a campaign, where every promise made in public has to survive the handover to delivery.",
   note: "Specimen customer, specimen hotel. The standards and the findings are real.",
@@ -174,7 +174,7 @@ export const storyProcess = {
   eyebrow: "04 · The assessment",
   heading: "I look from the outside, then write down what a customer sees.",
   standfirst:
-    "The second door. An assessment is not a mystery shop for its own sake: it is an independent reading of your business from the outside, followed by a plan you can use.",
+    "An assessment is not a mystery shop for its own sake. It is an independent reading of your business, followed by a plan you can use.",
   steps: [
     {
       number: "01",
@@ -195,7 +195,7 @@ export const storyProcess = {
 };
 
 export const storySimulation = {
-  eyebrow: "07 · The Self-Check",
+  eyebrow: "06 · The Self-Check",
   heading: "See where your business stands before we speak.",
   standfirst:
     "Sixteen questions. A score out of 32, your three weakest areas, and an optional customer simulation built from a few business figures. It takes about ten minutes and needs no account.",
@@ -208,7 +208,7 @@ export const storySimulation = {
 };
 
 export const storyClosing = {
-  eyebrow: "12 · Enquire",
+  eyebrow: "11 · Enquire",
   heading: "Tell me what is not working, or what you are launching.",
   standfirst:
     "Three fields, one honest answer, and a reply by 18:00 East Africa Time on the next working day. If you would rather talk first, the calendar and WhatsApp are on the enquiry page.",

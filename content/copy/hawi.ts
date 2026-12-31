@@ -3,18 +3,18 @@ export const hawiPage = {
   heading: "Hawi Kumsa",
   title: "Founder & Principal Consultant",
   standfirst:
-    "Independent brand, market and launch adviser and assessor in Addis Ababa. Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026 across business development, marketing research, audience insight and international conference and showcase delivery. Now based in Addis.",
+    "Two cities, one standard. Independent adviser and assessor in Addis Ababa. Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026 across business development, marketing research, audience insight and international conference and showcase delivery. Now based in Addis.",
   facts: [
     { figure: "26", unit: "years in the UK", text: "School, university and the career that shaped the eye." },
     { figure: "16", unit: "years in London", text: "2010 to 2026: business development, research and strategy, across five named employers." },
-    { figure: "12", unit: "years in research", text: "Studies designed and run end to end: brand tracking, segmentation, message testing, patient and KOL research." },
+    { figure: "12", unit: "years in research", text: "Studies designed and run end to end: brand tracking, segmentation and message testing." },
   ],
   letterHeading: "Why Addis",
   letter: [
     "Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026: business development, marketing research, audience insight and international conference and showcase delivery, with an MSc from Durham. Twelve of those years were inside the research profession, running market understanding, brand tracking, segmentation, sentiment and message testing, where the detail was the product.",
     "Addis has already shown its confidence: new hotels, full restaurants, private clinics, towers and halls that host the world. What it has not shown everywhere is the standard an international audience is used to: prices a visitor can find, an enquiry answered within the hour, a promise kept from the launch to the arrival.",
-    "So, two doors. The first is advisory: for an organisation, a public-facing initiative or a brand-led programme, audience first, then positioning, the narrative, the international standard and a phased launch roadmap. The second is an assessment: for a single-site business, one week, one visit, a written report and a plan in order of urgency.",
-    "I came home in 2026 to do my part. If this sounds like your work, book a fifteen-minute briefing, or start with the free Self-Check.",
+    "So, two doors. For a single-site business, an external assessment: one week, one visit, a written report and a plan in order of urgency. For an organisation, a public-facing initiative or a brand-led programme, advisory: audience first, then positioning, the narrative, the international standard and a phased roadmap.",
+    "I came home in 2026 to do my part. If this sounds like your work, start with the free Self-Check, or book a fifteen-minute briefing.",
   ],
   recordHeading: "Verified record",
   timeline: [
@@ -101,6 +101,6 @@ export const hawiPage = {
       text: "If you need one, it is signed before any material is shared. The standard draft is on this site.",
     },
   ],
-  portraitCaption: "Studio portrait · Addis Ababa, 2026",
+  portraitCaption: "Hawi Kumsa · Addis Ababa, 2026",
   signature: "Hawi Kumsa",
 };

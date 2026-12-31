@@ -8,7 +8,7 @@ import { standards } from "@/content/standards";
 export const metadata: Metadata = {
   title: "Method",
   description:
-    "The five standards, the four-phase advisory arc for organisations, public-facing initiatives and brand-led programmes, and the seven working days of an assessment in Addis Ababa.",
+    "The five standards, the seven working days of an assessment and the four-phase advisory arc for organisations, public-facing initiatives and brand-led programmes in Addis Ababa.",
 };
 
 export default function MethodPage() {
@@ -72,34 +72,10 @@ export default function MethodPage() {
         </div>
       </section>
 
-      <section id="advisory" className="section border-y border-line-soft">
-        <div className="shell">
-          <SectionHeading
-            eyebrow="02 · The advisory arc"
-            heading={methodPage.advisoryHeading}
-            lede={methodPage.advisoryIntro}
-          />
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
-            {methodPage.advisoryPhases.map((phase) => (
-              <article key={phase.title} className="card p-6">
-                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
-                  {phase.step}
-                </p>
-                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
-              </article>
-            ))}
-          </div>
-          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-ink/80">
-            {methodPage.advisoryOutputs}
-          </p>
-        </div>
-      </section>
-
-      <section id="week" className="section">
+      <section className="section border-y border-line-soft">
         <div className="shell grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="eyebrow">03 · The week</p>
+            <p className="eyebrow">02 · The week</p>
             <h2 className="heading mt-4">{methodPage.weekHeading}</h2>
             <p className="mt-5 text-sm leading-relaxed text-muted">{methodPage.weekIntro}</p>
             <div className="card-brass mt-8 p-5">
@@ -124,10 +100,34 @@ export default function MethodPage() {
         </div>
       </section>
 
-      <section className="section border-t border-line-soft">
+      <section id="advisory" className="section">
+        <div className="shell">
+          <SectionHeading
+            eyebrow="03 · The advisory arc"
+            heading={methodPage.advisoryHeading}
+            lede={methodPage.advisoryIntro}
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {methodPage.advisoryPhases.map((phase) => (
+              <article key={phase.title} className="card p-6">
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
+                  {phase.step}
+                </p>
+                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-ink/80">
+            {methodPage.advisoryOutputs}
+          </p>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="shell grid gap-12 lg:grid-cols-2">
           <div>
-            <p className="eyebrow">04 · Assessment scope</p>
+            <p className="eyebrow">04 · In scope</p>
             <h2 className="heading mt-4">{methodPage.scopeHeading}</h2>
             <ul className="mt-7 space-y-3">
               {methodPage.scope.map((item) => (
@@ -155,10 +155,10 @@ export default function MethodPage() {
 
       <section className="section-tight border-t border-line-soft">
         <div className="shell flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
-          <p className="font-serif text-3xl">Start with a fifteen-minute briefing.</p>
+          <p className="font-serif text-3xl">Start with the free Self-Check.</p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/enquire" className="btn btn-brass">
-              Book a briefing
+            <Link href="/check" className="btn btn-brass">
+              Take the Self-Check
             </Link>
             <Link href="/engagements" className="btn btn-ghost">
               See the engagements

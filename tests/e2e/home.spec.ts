@@ -5,7 +5,7 @@ test.describe("Home page", () => {
     await page.goto("/");
 
     await expect(page).toHaveTitle(/Lucid Elegance/i);
-    await expect(page.locator("h1")).toContainText("Know your market");
+    await expect(page.locator("h1")).toContainText("Two cities");
 
     const header = page.locator("header");
     const primaryNav = header.locator('nav[aria-label="Primary"]');

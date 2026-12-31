@@ -1,11 +1,10 @@
 # Lucid Elegance
 
-The website for Lucid Elegance, an independent brand, market and launch advisory
-practice in Addis Ababa led by Hawi Kumsa: research-led advisory for
-organisations, public-facing initiatives and brand-led programmes, and a
-seven-day external assessment for single-site businesses (hotels, restaurants,
-clinics, property, event venues and other customer-facing services). London
-standards, applied locally.
+The website for Lucid Elegance, an independent assessment and advisory practice
+in Addis Ababa led by Hawi Kumsa: a seven-day external assessment for
+single-site businesses (hotels, restaurants, clinics, property, event venues and
+other customer-facing services) and advisory for organisations, public-facing
+initiatives and brand-led programmes. London standards, applied locally.
 
 The design is a London editorial and civic-modernist catalogue: warm chalk
 paper, Portland-stone secondary surfaces, charcoal ink, hairline rules and a
