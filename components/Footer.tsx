@@ -49,6 +49,16 @@ export function Footer() {
                   Telegram {site.telegram}
                 </a>
               </li>
+              <li>
+                <a
+                  className="link-underline"
+                  href={site.linkedinHref}
+                  rel="me noreferrer"
+                  target="_blank"
+                >
+                  LinkedIn
+                </a>
+              </li>
             </ul>
           </div>
 

@@ -14,6 +14,7 @@ export const site = {
   phoneLondon: "+44 (0)7908 659211",
   telegram: "@LucideleganceET",
   telegramHref: "https://t.me/LucideleganceET",
+  linkedinHref: "https://www.linkedin.com/in/hawikumsa/",
   deskHours: "07:00 to 23:00 East Africa Time, every day",
   replyPromise: "By 18:00 East Africa Time on the next working day.",
   bookingWindow: "Monday to Friday, 09:00 to 17:00 East Africa Time.",

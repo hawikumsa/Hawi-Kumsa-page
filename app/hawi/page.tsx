@@ -44,6 +44,16 @@ export default function HawiPage() {
               </Link>
             </div>
             <p className="mt-5 font-mono text-[0.58rem] uppercase leading-relaxed tracking-[0.14em] text-muted">
+              <a
+                className="link-underline"
+                href={site.linkedinHref}
+                rel="me noreferrer"
+                target="_blank"
+              >
+                LinkedIn
+              </a>
+            </p>
+            <p className="mt-3 font-mono text-[0.58rem] uppercase leading-relaxed tracking-[0.14em] text-muted">
               {site.capacityLine}
             </p>
           </div>
