@@ -13,6 +13,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { StudioPortrait } from "@/components/StudioPortrait";
 import { StandardsCards } from "@/components/StandardsCards";
 import {
+  advisorySection,
   diaspora,
   engagementsSection,
   enquireSection,
@@ -30,14 +31,16 @@ import {
   storyProcess,
   storySimulation,
 } from "@/content/copy/story";
+import { capabilities } from "@/content/capabilities";
+import { methodPage } from "@/content/copy/method";
 import { scopeNote } from "@/content/pricing";
 import { site } from "@/content/site";
 import { standards } from "@/content/standards";
 
 export const metadata: Metadata = {
-  title: "Lucid Elegance · Two cities. One standard.",
+  title: "Lucid Elegance · Brand, market and launch advisory",
   description:
-    "An independent assessment and advisory practice in Addis Ababa led by Hawi Kumsa: a seven-day external assessment for hotels, restaurants, clinics, brokerages and event venues, and advisory for organisations, public-facing initiatives and brand-led programmes. London standards, applied locally.",
+    "Lucid Elegance is the independent brand, market and launch advisory practice of Hawi Kumsa in Addis Ababa: research-led advisory for organisations, public-facing initiatives and brand-led programmes, and a seven-day external assessment for single-site businesses. London standards, applied locally.",
 };
 
 const illustrativeScores = [2, 3, 1, 2, 4, 2, 3, 2];
@@ -57,8 +60,8 @@ export default function HomePage() {
               <p className="eyebrow">{hero.eyebrow}</p>
             </div>
             <h1 className="hero-display mt-7">
-              <span className="hero-line">Two cities.</span>
-              <span className="hero-line hero-line-em">One standard.</span>
+              <span className="hero-line">{hero.headlineLines[0]}</span>
+              <span className="hero-line hero-line-em">{hero.headlineLines[1]}</span>
             </h1>
             <p className="lede mt-8 max-w-xl">{hero.subheadline}</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
@@ -73,8 +76,8 @@ export default function HomePage() {
               {hero.reassurance}
             </p>
 
-            <a href="#story" className="scroll-cue mt-14">
-              <span>Scroll to follow one stay</span>
+            <a href="#work" className="scroll-cue mt-14">
+              <span>{hero.scrollCue}</span>
               <span className="scroll-cue-line" aria-hidden="true" />
             </a>
           </div>
@@ -99,7 +102,7 @@ export default function HomePage() {
       {/* ---------------------------------------------------------------- */}
       {/* Two ways to work                                                  */}
       {/* ---------------------------------------------------------------- */}
-      <section className="section border-b border-line-soft">
+      <section id="work" className="section border-b border-line-soft">
         <div className="shell">
           <SectionHeading
             eyebrow={twoDoors.eyebrow}
@@ -117,6 +120,144 @@ export default function HomePage() {
                 </Link>
               </article>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------------- */}
+      {/* Capabilities                                                      */}
+      {/* ---------------------------------------------------------------- */}
+      <section className="section border-b border-line-soft">
+        <div className="shell">
+          <SectionHeading
+            eyebrow={capabilities.eyebrow}
+            heading={capabilities.heading}
+            lede={capabilities.lede}
+          />
+          <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {capabilities.items.map((item, index) => (
+              <article key={item.title} className="card p-6">
+                <p className="index-number">{String(index + 1).padStart(2, "0")}</p>
+                <h3 className="mt-3 font-serif text-2xl">{item.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-muted">{item.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-6 max-w-3xl text-xs leading-relaxed text-muted">
+            {capabilities.note}
+          </p>
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------------- */}
+      {/* The advisory arc                                                  */}
+      {/* ---------------------------------------------------------------- */}
+      <section className="section border-b border-line-soft">
+        <div className="shell">
+          <SectionHeading
+            eyebrow={advisorySection.eyebrow}
+            heading={advisorySection.heading}
+            lede={advisorySection.lede}
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            {methodPage.advisoryPhases.map((phase) => (
+              <article key={phase.title} className="card p-6">
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
+                  {phase.step}
+                </p>
+                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-8 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <p className="max-w-2xl text-sm leading-relaxed text-ink/80">
+              {methodPage.advisoryOutputs}
+            </p>
+            <Link href={advisorySection.linkHref} className="link-arrow self-start md:self-auto">
+              {advisorySection.linkLabel}
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------------- */}
+      {/* Process                                                           */}
+      {/* ---------------------------------------------------------------- */}
+      <section className="section">
+        <div className="shell">
+          <SectionHeading
+            eyebrow={storyProcess.eyebrow}
+            heading={storyProcess.heading}
+            lede={storyProcess.standfirst}
+          />
+
+          <div className="process-grid">
+            {storyProcess.steps.map((step) => (
+              <article key={step.number} className="process-step">
+                <div className="process-step-head">
+                  <span className="font-serif text-5xl text-accent">
+                    {step.number}
+                  </span>
+                  <span className="h-px flex-1 bg-line" aria-hidden="true" />
+                </div>
+                <h3 className="mt-6 font-serif text-3xl">{step.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-ink/75">
+                  {step.body}
+                </p>
+              </article>
+            ))}
+          </div>
+
+          <div className="mt-12 grid gap-6 lg:grid-cols-12">
+            <div className="paper p-6 sm:p-8 lg:col-span-7">
+              <div className="flex items-center justify-between gap-4 border-b border-ink/15 pb-4">
+                <p className="eyebrow-dark">Illustrative scorecard</p>
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-dark">
+                  Illustrative Standard Specimen
+                </p>
+              </div>
+              <div className="mt-6 space-y-3">
+                {illustrativeScores.map((value, index) => (
+                  <div
+                    key={index}
+                    className="grid grid-cols-[1fr_auto] items-center gap-4"
+                  >
+                    <div className="flex items-center gap-3">
+                      <span className="font-mono text-[0.6rem] text-muted-dark">
+                        0{index + 1}
+                      </span>
+                      <span className="h-2 w-full bg-ink/10">
+                        <span
+                          className="block h-2 bg-ink"
+                          style={{ width: `${(value / 4) * 100}%` }}
+                        />
+                      </span>
+                    </div>
+                    <span className="font-mono text-xs tabular-nums text-ink">
+                      {value}/4
+                    </span>
+                  </div>
+                ))}
+              </div>
+              <p className="mt-6 border-t border-ink/15 pt-4 text-xs leading-relaxed text-muted-dark">
+                An Illustrative Standard Specimen: the shape of a scorecard for a single-site
+                business. It is not a client result.
+              </p>
+            </div>
+
+            <div className="lg:col-span-5">
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+                {whatWeDo.points.map((point) => (
+                  <div key={point.title} className="card p-5">
+                    <h3 className="font-serif text-xl">{point.title}</h3>
+                    <p className="mt-2 text-xs leading-relaxed text-muted">
+                      {point.text}
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -209,94 +350,13 @@ export default function HomePage() {
       </section>
 
       {/* ---------------------------------------------------------------- */}
-      {/* Process                                                           */}
-      {/* ---------------------------------------------------------------- */}
-      <section className="section">
-        <div className="shell">
-          <SectionHeading
-            eyebrow={storyProcess.eyebrow}
-            heading={storyProcess.heading}
-            lede={storyProcess.standfirst}
-          />
-
-          <div className="process-grid">
-            {storyProcess.steps.map((step) => (
-              <article key={step.number} className="process-step">
-                <div className="process-step-head">
-                  <span className="font-serif text-5xl text-accent">
-                    {step.number}
-                  </span>
-                  <span className="h-px flex-1 bg-line" aria-hidden="true" />
-                </div>
-                <h3 className="mt-6 font-serif text-3xl">{step.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-ink/75">
-                  {step.body}
-                </p>
-              </article>
-            ))}
-          </div>
-
-          <div className="mt-12 grid gap-6 lg:grid-cols-12">
-            <div className="paper p-6 sm:p-8 lg:col-span-7">
-              <div className="flex items-center justify-between gap-4 border-b border-ink/15 pb-4">
-                <p className="eyebrow-dark">Illustrative scorecard</p>
-                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-dark">
-                  Illustrative Standard Specimen
-                </p>
-              </div>
-              <div className="mt-6 space-y-3">
-                {illustrativeScores.map((value, index) => (
-                  <div
-                    key={index}
-                    className="grid grid-cols-[1fr_auto] items-center gap-4"
-                  >
-                    <div className="flex items-center gap-3">
-                      <span className="font-mono text-[0.6rem] text-muted-dark">
-                        0{index + 1}
-                      </span>
-                      <span className="h-2 w-full bg-ink/10">
-                        <span
-                          className="block h-2 bg-ink"
-                          style={{ width: `${(value / 4) * 100}%` }}
-                        />
-                      </span>
-                    </div>
-                    <span className="font-mono text-xs tabular-nums text-ink">
-                      {value}/4
-                    </span>
-                  </div>
-                ))}
-              </div>
-              <p className="mt-6 border-t border-ink/15 pt-4 text-xs leading-relaxed text-muted-dark">
-                An Illustrative Standard Specimen: the shape of a scorecard for a single-location
-                property. It is not a client result.
-              </p>
-            </div>
-
-            <div className="lg:col-span-5">
-              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-                {whatWeDo.points.map((point) => (
-                  <div key={point.title} className="card p-5">
-                    <h3 className="font-serif text-xl">{point.title}</h3>
-                    <p className="mt-2 text-xs leading-relaxed text-muted">
-                      {point.text}
-                    </p>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* ---------------------------------------------------------------- */}
       {/* Standards                                                         */}
       {/* ---------------------------------------------------------------- */}
       <section className="section border-y border-line-soft">
         <div className="shell">
           <SectionHeading
-            eyebrow="04 · The five standards"
-            heading="Five behaviours a guest can feel."
+            eyebrow="06 · The five standards"
+            heading="Five behaviours a customer can feel."
             lede="Every finding in an assessment is tied to one of these. Open a card to see the benchmark scenario: one failing example and one passing one, drawn from a clinic, a property viewing, a restaurant booking and a hotel stay."
           />
           <div className="mt-12">
@@ -471,13 +531,13 @@ export default function HomePage() {
       <section className="section border-y border-line-soft">
         <div className="shell grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="eyebrow">09 · Questions</p>
+            <p className="eyebrow">11 · Questions</p>
             <h2 className="heading mt-4">The questions worth asking first.</h2>
             <p className="mt-5 text-sm leading-relaxed text-muted">
               A{" "}
               <Glossary
                 term="burning issue"
-                definition="A problem that is costing you guests or money now."
+                definition="A problem that is costing you customers or money now."
               />{" "}
               is the unit the report works in. Three of them, one action each.
             </p>

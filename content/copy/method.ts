@@ -2,7 +2,7 @@ export const methodPage = {
   eyebrow: "The method",
   heading: "One standard, applied two ways.",
   standfirst:
-    "The standards never change; only the tempo does. An assessment is measured in a seven-day week. An advisory engagement is measured in phases. Both end in a written plan with an owner and a date against each step.",
+    "The standards never change; only the tempo does. Advisory runs in four phases for organisations, public-facing initiatives and brand-led programmes. An assessment runs in seven working days for single-site businesses. Both end in a written plan with an owner and a date against each step.",
   standardsHeading: "The five standards",
   standardsIntro:
     "Every finding is tied to one of these. They are the behaviours a customer can feel, whether or not they can name them, in a hotel, a clinic, a restaurant, a sales office, an event venue or a public-facing programme.",
@@ -33,7 +33,7 @@ export const methodPage = {
   ],
   visitNote:
     "Visits are paid at point of sale, not comped. A free stay changes what I see, and it changes what a customer is told afterwards.",
-  advisoryHeading: "The advisory arc",
+  advisoryHeading: "Four phases, audience first.",
   advisoryIntro:
     "For an organisation, a public-facing initiative or a brand-led programme, the same standard runs through four phases. The work starts with the audience, not the creative.",
   advisoryPhases: [

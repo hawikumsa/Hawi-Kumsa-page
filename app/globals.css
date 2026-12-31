@@ -797,7 +797,7 @@ details.faq[open] summary::after {
 .hero-display {
   font-family: var(--font-serif);
   font-weight: 400;
-  font-size: clamp(3.2rem, 8.6vw, 7.4rem);
+  font-size: clamp(3.2rem, 5.8vw, 5.2rem);
   line-height: 0.9;
   letter-spacing: -0.03em;
 }

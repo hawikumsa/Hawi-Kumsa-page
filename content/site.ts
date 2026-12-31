@@ -3,7 +3,7 @@ export const site = {
   owner: "Hawi Kumsa",
   title: "Founder & Principal Consultant",
   description:
-    "An independent assessment and advisory practice in Addis Ababa led by Hawi Kumsa. External assessments for single-site businesses; advisory for organisations, public-facing initiatives and brand-led programmes. London standards, applied locally.",
+    "An independent brand, market and launch advisory practice in Addis Ababa led by Hawi Kumsa: research-led advisory for organisations, public-facing initiatives and brand-led programmes, and a seven-day external assessment for single-site businesses. London standards, applied locally.",
   url: "https://lucidelegance.et",
   email: "hawi@lucidelegance.et",
   whatsapp: {
@@ -18,16 +18,16 @@ export const site = {
   replyPromise: "By 18:00 East Africa Time on the next working day.",
   bookingWindow: "Monday to Friday, 09:00 to 17:00 East Africa Time.",
   capacityLine: "Two engagements a month, so each one gets the full week.",
-  identityLine: "An independent assessment and advisory practice led by Hawi Kumsa.",
+  identityLine: "An independent brand, market and launch advisory practice led by Hawi Kumsa.",
 } as const;
 
 export const sectors = [
+  "Organisations, public-facing initiatives and brand-led programmes",
   "Boutique and luxury hotels",
   "Restaurants and cafés",
   "Private clinics and wellness centres",
   "Real estate developers and brokerages",
   "Event and conference venues",
-  "Organisations, public-facing initiatives and brand-led programmes",
 ] as const;
 
 export const navigation = [

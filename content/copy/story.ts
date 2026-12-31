@@ -1,9 +1,9 @@
 export const storyIntro = {
-  eyebrow: "02 · The customer's walk",
-  heading: "One booking. Six moments.",
+  eyebrow: "05 · Inside the assessment",
+  heading: "One stay. Six moments.",
   standfirst:
-    "An Illustrative Standard Specimen: one customer moving through a single-property stay, built to show the standard rather than to report a business. The same six moments run through a clinic enquiry, a property viewing, a table booking and an event enquiry, and the same discipline runs through a campaign, where every promise made in public has to survive the handover to delivery.",
-  note: "Specimen customer, specimen property. The standards and the findings are real.",
+    "An Illustrative Standard Specimen: one customer moving through a single-hotel stay, built to show the standard rather than to report a business. The same six moments run through a clinic enquiry, a property viewing, a table booking and an event enquiry, and the same discipline runs through a campaign, where every promise made in public has to survive the handover to delivery.",
+  note: "Specimen customer, specimen hotel. The standards and the findings are real.",
 };
 
 export type StoryArtifactKind =
@@ -149,7 +149,7 @@ export const storyArtifacts = {
 
 export const storyInterlude = {
   eyebrow: "The gap",
-  heading: "A guest does not see eight departments. They see one evening.",
+  heading: "A customer does not see eight departments. They see one evening.",
   body: "A stay is not judged in one moment. It is judged in the gaps between them. The message that is not answered. The promise that is not passed on. The price that is not written down. Those gaps are what an assessment looks for.",
   facts: [
     {
@@ -165,26 +165,26 @@ export const storyInterlude = {
     {
       figure: "7",
       unit: "working days",
-      text: "From kick-off to the assessment report, for the Tier 1 assessment.",
+      text: "From kick-off handover to debrief, inside one working week.",
     },
   ],
 };
 
 export const storyProcess = {
-  eyebrow: "03 · The assessment",
-  heading: "I look from the outside, then write down what a guest sees.",
+  eyebrow: "04 · The assessment",
+  heading: "I look from the outside, then write down what a customer sees.",
   standfirst:
-    "An assessment is not a mystery shop for its own sake. It is an independent reading of your business, followed by a plan you can use.",
+    "The second door. An assessment is not a mystery shop for its own sake: it is an independent reading of your business from the outside, followed by a plan you can use.",
   steps: [
     {
       number: "01",
       title: "The public view",
-      body: "Your website, listings, reviews and booking path, read the way a first-time guest reads them. I record what is clear, what is missing and what contradicts itself.",
+      body: "Your website, listings, reviews and booking path, read the way a first-time customer reads them. I record what is clear, what is missing and what contradicts itself.",
     },
     {
       number: "02",
       title: "The visit",
-      body: "A visit as a guest, paid at point of sale. I watch the arrival, the service and the recovery when something goes wrong. Roles and shifts are described, never individuals.",
+      body: "A visit as a customer, paid at point of sale. I watch the arrival, the service and the recovery when something goes wrong. Roles and shifts are described, never individuals.",
     },
     {
       number: "03",
@@ -195,11 +195,11 @@ export const storyProcess = {
 };
 
 export const storySimulation = {
-  eyebrow: "05 · The Self-Check",
+  eyebrow: "07 · The Self-Check",
   heading: "See where your business stands before we speak.",
   standfirst:
-    "Sixteen questions. A score out of 32, your three weakest areas, and an optional guest simulation built from a few business figures. It takes about ten minutes and needs no account.",
-  note: "The simulation is a model, not a forecast of sales or a measure of real guests.",
+    "Sixteen questions. A score out of 32, your three weakest areas, and an optional customer simulation built from a few business figures. It takes about ten minutes and needs no account.",
+  note: "The simulation is a model, not a forecast of sales or a measure of real customers.",
   cta: "Take the free Self-Check",
   secondaryCta: "How the score works",
   sampleLabel: "Illustrative Standard Specimen · Hotel A",
@@ -208,7 +208,7 @@ export const storySimulation = {
 };
 
 export const storyClosing = {
-  eyebrow: "10 · Enquire",
+  eyebrow: "12 · Enquire",
   heading: "Tell me what is not working, or what you are launching.",
   standfirst:
     "Three fields, one honest answer, and a reply by 18:00 East Africa Time on the next working day. If you would rather talk first, the calendar and WhatsApp are on the enquiry page.",

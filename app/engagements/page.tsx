@@ -17,7 +17,7 @@ import { sectors, site } from "@/content/site";
 export const metadata: Metadata = {
   title: "Engagements",
   description:
-    "Two ways to work with Lucid Elegance in Addis Ababa: a fixed-scope seven-day assessment for single-site businesses, or advisory in four phases for organisations, public-facing initiatives and brand-led programmes. Every fee is quoted in the written proposal.",
+    "Two ways to work with Lucid Elegance in Addis Ababa: advisory in four phases for organisations, public-facing initiatives and brand-led programmes, or a fixed-scope seven-day assessment for single-site businesses. Every fee is quoted in the written proposal.",
 };
 
 export default function EngagementsPage() {
@@ -27,7 +27,7 @@ export default function EngagementsPage() {
         eyebrow="Engagements"
         title="Two ways to work."
         accent="One standard."
-        standfirst="A fixed-scope assessment for single-site businesses, or advisory in four phases for organisations, public-facing initiatives and brand-led programmes. Every fee is quoted in writing after a short briefing, so the scope, the fee and what you receive are agreed before anything starts."
+        standfirst="Advisory in four phases for organisations, public-facing initiatives and brand-led programmes, or a fixed-scope assessment for single-site businesses. Every fee is quoted in writing after a short briefing, so the scope, the fee and what you receive are agreed before anything starts."
         mark="Engagements · 02"
       >
         <p className="max-w-2xl font-mono text-[0.62rem] uppercase leading-relaxed tracking-[0.12em] text-muted">
@@ -53,10 +53,44 @@ export default function EngagementsPage() {
         </div>
       </section>
 
-      <section id="assessment" className="section border-t border-line-soft">
+      <section id="advisory" className="section border-t border-line-soft">
         <div className="shell">
           <SectionHeading
-            eyebrow="01 · The assessment"
+            eyebrow="01 · The advisory"
+            heading="Four phases, written to be handed over."
+            lede={methodPage.advisoryIntro}
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {methodPage.advisoryPhases.map((phase) => (
+              <article key={phase.title} className="card p-6">
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
+                  {phase.step}
+                </p>
+                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-8 grid gap-6 lg:grid-cols-12">
+            <p className="text-sm leading-relaxed text-ink/80 lg:col-span-7">
+              {methodPage.advisoryOutputs}
+            </p>
+            <div className="lg:col-span-5">
+              <div className="card-brass p-5">
+                <p className="text-sm leading-relaxed text-ink/80">{advisoryNote}</p>
+              </div>
+              <Link href="/method#advisory" className="link-arrow mt-5">
+                Read the full method
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="assessment" className="section border-y border-line-soft">
+        <div className="shell">
+          <SectionHeading
+            eyebrow="02 · The assessment"
             heading="Three sizes. One week."
             lede="The band follows the size of the business or initiative, not the sector. The scope below is the scope in the agreement; the fee is stated in the written proposal."
           />
@@ -88,40 +122,6 @@ export default function EngagementsPage() {
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-muted">
             {scopeNote} {site.capacityLine}
           </p>
-        </div>
-      </section>
-
-      <section id="advisory" className="section border-y border-line-soft">
-        <div className="shell">
-          <SectionHeading
-            eyebrow="02 · The advisory"
-            heading="Four phases, written to be handed over."
-            lede={methodPage.advisoryIntro}
-          />
-          <div className="mt-12 grid gap-5 md:grid-cols-2">
-            {methodPage.advisoryPhases.map((phase) => (
-              <article key={phase.title} className="card p-6">
-                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
-                  {phase.step}
-                </p>
-                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
-              </article>
-            ))}
-          </div>
-          <div className="mt-8 grid gap-6 lg:grid-cols-12">
-            <p className="text-sm leading-relaxed text-ink/80 lg:col-span-7">
-              {methodPage.advisoryOutputs}
-            </p>
-            <div className="lg:col-span-5">
-              <div className="card-brass p-5">
-                <p className="text-sm leading-relaxed text-ink/80">{advisoryNote}</p>
-              </div>
-              <Link href="/method" className="link-arrow mt-5">
-                Read the full method
-              </Link>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -183,7 +183,7 @@ export default function EngagementsPage() {
 
       <section className="section-tight border-t border-line-soft">
         <div className="shell flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
-          <p className="font-serif text-3xl">Three sizes, or four phases. Start with a conversation.</p>
+          <p className="font-serif text-3xl">Four phases, or three sizes. Start with a conversation.</p>
           <div className="flex flex-wrap gap-3">
             <Link href="/enquire" className="btn btn-brass">
               Book a briefing
