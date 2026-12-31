@@ -4,7 +4,7 @@ import { expect, test } from "@playwright/test";
 const routes = [
   "/",
   "/method",
-  "/pricing",
+  "/engagements",
   "/proof",
   "/hawi",
   "/faq",

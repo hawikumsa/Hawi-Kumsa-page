@@ -1,8 +1,10 @@
 # Lucid Elegance
 
-The website for Lucid Elegance, an independent assessment practice for premium
-businesses in Addis Ababa: hotels, restaurants, clinics, property, event venues
-and other customer-facing services. London standards, applied locally.
+The website for Lucid Elegance, an independent assessment and advisory practice
+in Addis Ababa led by Hawi Kumsa: a seven-day external assessment for
+single-site businesses (hotels, restaurants, clinics, property, event venues and
+other customer-facing services) and advisory for organisations, public-facing
+initiatives and brand-led programmes. London standards, applied locally.
 
 The design is a London editorial and civic-modernist catalogue: warm chalk
 paper, Portland-stone secondary surfaces, charcoal ink, hairline rules and a
@@ -88,9 +90,9 @@ pnpm db:migrate
 
 | Route | Purpose |
 | --- | --- |
-| `/` | Scroll-driven guest story, process, proof, pricing and quick enquiry |
-| `/method` | The five standards, the week and the visit note |
-| `/pricing` | Price bands, inclusions and payment terms |
+| `/` | Two ways to work, the six-moment customer walk, process, proof, scope builder and quick enquiry |
+| `/method` | The five standards, the assessment week and the four-phase advisory arc |
+| `/engagements` | Assessment bands (no public prices), the advisory arc, optional additions and how fees are set |
 | `/proof` | Verification ledger and what can be claimed |
 | `/hawi` | Founder profile and credentials |
 | `/faq` | Common questions |
@@ -100,6 +102,9 @@ pnpm db:migrate
 | `/check/result` | Score, burning issues and report email |
 | `/library` | Checklist placeholder, linked from the footer only |
 | `/privacy`, `/terms`, `/cookies`, `/nda` | Legal drafts |
+
+`/pricing` permanently redirects to `/engagements`; public fees are quoted only
+in the written proposal.
 
 ## Deploying to Vercel
 

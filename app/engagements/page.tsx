@@ -2,36 +2,37 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/PageHero";
 import { SectionHeading } from "@/components/SectionHeading";
+import { methodPage } from "@/content/copy/method";
 import {
+  advisoryNote,
   creditTerms,
-  currencyLine,
-  extras,
   paymentTerms,
-  priceBands,
+  scopeBands,
+  scopeExtras,
+  scopeNote,
   shortfallRule,
-  tierBuild,
-  tierNote,
 } from "@/content/pricing";
 import { sectors, site } from "@/content/site";
 
 export const metadata: Metadata = {
-  title: "Pricing",
+  title: "Engagements",
   description:
-    "Three fixed prices in US dollars for the seven-day assessment of a hotel, restaurant, clinic, real estate practice or event venue in Addis Ababa, with the extras and the payment terms.",
+    "Two ways to work with Lucid Elegance in Addis Ababa: a fixed-scope seven-day assessment for single-site businesses, or advisory in four phases for organisations, public-facing initiatives and brand-led programmes. Every fee is quoted in the written proposal.",
 };
 
-export default function PricingPage() {
+export default function EngagementsPage() {
   return (
     <>
       <PageHero
-        eyebrow="Pricing"
-        title="Three sizes."
-        accent="Fixed prices, printed before the first call."
-        standfirst="Start with a fixed-price assessment for your size, in any of the sectors below. Anything beyond it is quoted once I know what your business looks like."
-        mark="Pricing · 02"
+        eyebrow="Engagements"
+        title="Two ways to work."
+        accent="One standard."
+        standfirst="A fixed-scope assessment for single-site businesses, or advisory in four phases for organisations, public-facing initiatives and brand-led programmes. Every fee is quoted in writing after a short briefing, so the scope, the fee and what you receive are agreed before anything starts."
+        mark="Engagements · 02"
       >
         <p className="max-w-2xl font-mono text-[0.62rem] uppercase leading-relaxed tracking-[0.12em] text-muted">
-          {currencyLine}
+          Where a project needs film, translation or design specialists, they are named in the
+          proposal before work starts.
         </p>
       </PageHero>
 
@@ -52,15 +53,15 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="section border-t border-line-soft">
+      <section id="assessment" className="section border-t border-line-soft">
         <div className="shell">
           <SectionHeading
-            eyebrow="01 · The bands"
-            heading="One week, one auditor, one price."
-            lede="The band follows the size of the business, not the sector. The scope below is the scope in the agreement."
+            eyebrow="01 · The assessment"
+            heading="Three sizes. One week."
+            lede="The band follows the size of the business or initiative, not the sector. The scope below is the scope in the agreement; the fee is stated in the written proposal."
           />
           <div className="mt-12 grid gap-5 lg:grid-cols-3">
-            {priceBands.map((band, index) => (
+            {scopeBands.map((band, index) => (
               <article key={band.id} className="paper flex flex-col p-7">
                 <div className="flex items-baseline justify-between gap-4">
                   <p className="index-number">0{index + 1}</p>
@@ -69,10 +70,6 @@ export default function PricingPage() {
                   </p>
                 </div>
                 <h3 className="mt-4 font-serif text-4xl">{band.name}</h3>
-                <p className="mt-4 flex items-baseline gap-3">
-                  <span className="font-mono text-3xl text-accent">{band.usdLabel}</span>
-                  <span className="font-mono text-xs text-muted">{band.etbLabel}</span>
-                </p>
                 <div className="mt-7 border-t border-ink/12 pt-5">
                   <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-dark">
                     Fits
@@ -89,41 +86,73 @@ export default function PricingPage() {
             ))}
           </div>
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-muted">
-            {site.capacityLine} The Small scope is the default scope and is marked for confirmation
-            in the proposal. The Medium and Large scopes follow the same structure.
+            {scopeNote} {site.capacityLine}
           </p>
         </div>
       </section>
 
-      <section className="section border-y border-line-soft">
+      <section id="advisory" className="section border-y border-line-soft">
+        <div className="shell">
+          <SectionHeading
+            eyebrow="02 · The advisory"
+            heading="Four phases, written to be handed over."
+            lede={methodPage.advisoryIntro}
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {methodPage.advisoryPhases.map((phase) => (
+              <article key={phase.title} className="card p-6">
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
+                  {phase.step}
+                </p>
+                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
+              </article>
+            ))}
+          </div>
+          <div className="mt-8 grid gap-6 lg:grid-cols-12">
+            <p className="text-sm leading-relaxed text-ink/80 lg:col-span-7">
+              {methodPage.advisoryOutputs}
+            </p>
+            <div className="lg:col-span-5">
+              <div className="card-brass p-5">
+                <p className="text-sm leading-relaxed text-ink/80">{advisoryNote}</p>
+              </div>
+              <Link href="/method" className="link-arrow mt-5">
+                Read the full method
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="section">
         <div className="shell grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
-            <SectionHeading eyebrow="02 · Extras" heading="Beyond the band." />
+            <SectionHeading eyebrow="03 · Optional additions" heading="Beyond the band." />
             <ul className="mt-8 space-y-4">
-              {extras.map((extra) => (
-                <li key={extra.name} className="border-t border-line-soft pt-3">
-                  <div className="flex items-baseline justify-between gap-4">
-                    <span className="text-sm text-ink/80">{extra.name}</span>
-                    <span className="whitespace-nowrap font-mono text-sm text-accent">
-                      {extra.usdLabel}
-                      <span className="ml-2 text-[0.65rem] text-muted">{extra.etbLabel}</span>
-                    </span>
-                  </div>
+              {scopeExtras.map((extra) => (
+                <li key={extra.id} className="border-t border-line-soft pt-3">
+                  <p className="text-sm text-ink/80">{extra.label}</p>
                   {extra.note ? (
                     <p className="mt-1 text-xs text-muted">{extra.note}</p>
                   ) : null}
                 </li>
               ))}
             </ul>
+            <p className="mt-6 max-w-md text-xs leading-relaxed text-muted">
+              None of these is required. Each is itemised in the written proposal so you can see
+              exactly what is included before anything starts.
+            </p>
             <div className="mt-8">
               <Link href="/check" className="link-arrow">
-                Work your own scope out in the calculator
+                Take the Self-Check first
               </Link>
             </div>
           </div>
 
           <div className="lg:col-span-7">
-            <div className="grid gap-5 sm:grid-cols-2">
+            <SectionHeading eyebrow="04 · How the fee is set" heading="One page, before anything starts." />
+            <div className="mt-8 grid gap-5 sm:grid-cols-2">
               <div className="card p-6">
                 <h3 className="eyebrow">Payment</h3>
                 <ul className="mt-4 space-y-2 text-sm text-ink/80">
@@ -132,8 +161,8 @@ export default function PricingPage() {
                   ))}
                 </ul>
                 <p className="mt-4 text-xs leading-relaxed text-muted">
-                  Invoiced in US dollars. Bank transfer, or the local equivalent agreed in the
-                  proposal.
+                  Invoices are raised in US dollars, or the local equivalent agreed in the
+                  proposal. Bank transfer, or the equivalent agreed in the proposal.
                 </p>
               </div>
               <div className="card p-6">
@@ -152,37 +181,15 @@ export default function PricingPage() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="shell">
-          <SectionHeading
-            eyebrow="03 · Tier 2 and Tier 3"
-            heading={tierNote}
-            lede="The assessment fee is credited against either tier if you sign within 30 days of the report."
-          />
-          <div className="mt-10 grid gap-5 md:grid-cols-2">
-            {tierBuild.map((tier) => (
-              <div key={tier.name} className="card p-6">
-                <h3 className="font-serif text-2xl">{tier.name}</h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted">{tier.text}</p>
-              </div>
-            ))}
-          </div>
-          <p className="mt-6 max-w-3xl text-xs leading-relaxed text-muted">
-            The day rate is not published. It is stated in the proposal, with the partner costs
-            and the management fee shown separately.
-          </p>
-        </div>
-      </section>
-
       <section className="section-tight border-t border-line-soft">
         <div className="shell flex flex-col gap-6 py-8 md:flex-row md:items-center md:justify-between">
-          <p className="font-serif text-3xl">Not sure which band fits?</p>
+          <p className="font-serif text-3xl">Three sizes, or four phases. Start with a conversation.</p>
           <div className="flex flex-wrap gap-3">
-            <Link href="/check" className="btn btn-brass">
-              Take the Self-Check
+            <Link href="/enquire" className="btn btn-brass">
+              Book a briefing
             </Link>
-            <Link href="/enquire" className="btn btn-ghost">
-              Ask a question
+            <Link href="/check" className="btn btn-ghost">
+              Take the Self-Check
             </Link>
           </div>
         </div>

@@ -8,17 +8,18 @@ import { StoryArtifact } from "@/components/story/StoryArtifact";
 import { GuestMosaic } from "@/components/story/GuestMosaic";
 import { QuickLead } from "@/components/leads/QuickLead";
 import { References } from "@/components/References";
-import { ScopeCalculator } from "@/components/ScopeCalculator";
+import { ScopeBuilder } from "@/components/ScopeBuilder";
 import { SectionHeading } from "@/components/SectionHeading";
 import { StudioPortrait } from "@/components/StudioPortrait";
 import { StandardsCards } from "@/components/StandardsCards";
 import {
   diaspora,
+  engagementsSection,
   enquireSection,
   hero,
-  methodNumbers,
   proofSection,
   selfCheckSection,
+  twoDoors,
   whatWeDo,
 } from "@/content/copy/home";
 import {
@@ -29,14 +30,14 @@ import {
   storyProcess,
   storySimulation,
 } from "@/content/copy/story";
-import { shortfallRule } from "@/content/pricing";
+import { scopeNote } from "@/content/pricing";
 import { site } from "@/content/site";
 import { standards } from "@/content/standards";
 
 export const metadata: Metadata = {
   title: "Lucid Elegance · Two cities. One standard.",
   description:
-    "An independent seven-day assessment for reputation-driven businesses in Addis Ababa: hotels, restaurants and cafés, clinics and wellness centres, real estate practices, and event venues. London standards, applied locally.",
+    "An independent assessment and advisory practice in Addis Ababa led by Hawi Kumsa: a seven-day external assessment for hotels, restaurants, clinics, brokerages and event venues, and advisory for organisations, public-facing initiatives and brand-led programmes. London standards, applied locally.",
 };
 
 const illustrativeScores = [2, 3, 1, 2, 4, 2, 3, 2];
@@ -90,6 +91,31 @@ export default function HomePage() {
                 <span className="standards-strip-number">{standard.order}</span>
                 {standard.name}
               </span>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ---------------------------------------------------------------- */}
+      {/* Two ways to work                                                  */}
+      {/* ---------------------------------------------------------------- */}
+      <section className="section border-b border-line-soft">
+        <div className="shell">
+          <SectionHeading
+            eyebrow={twoDoors.eyebrow}
+            heading={twoDoors.heading}
+            lede={twoDoors.lede}
+          />
+          <div className="mt-12 grid gap-6 lg:grid-cols-2">
+            {twoDoors.doors.map((door) => (
+              <article key={door.id} className="paper flex flex-col p-7 sm:p-9">
+                <p className="eyebrow-dark">{door.eyebrow}</p>
+                <h3 className="mt-4 font-serif text-3xl">{door.audience}</h3>
+                <p className="mt-4 text-base leading-relaxed text-ink/80">{door.body}</p>
+                <Link href={door.cta.href} className="link-arrow mt-7 self-start">
+                  {door.cta.label}
+                </Link>
+              </article>
             ))}
           </div>
         </div>
@@ -269,7 +295,7 @@ export default function HomePage() {
       <section className="section border-y border-line-soft">
         <div className="shell">
           <SectionHeading
-            eyebrow="03 · The five standards"
+            eyebrow="04 · The five standards"
             heading="Five behaviours a guest can feel."
             lede="Every finding in an assessment is tied to one of these. Open a card to see the benchmark scenario: one failing example and one passing one, drawn from a clinic, a property viewing, a restaurant booking and a hotel stay."
           />
@@ -309,6 +335,9 @@ export default function HomePage() {
                   </li>
                 ))}
               </ul>
+              <p className="mt-5 max-w-md text-xs leading-relaxed text-muted-dark">
+                {selfCheckSection.note}
+              </p>
               <div className="mt-9 flex flex-wrap gap-3">
                 <Link href="/check" className="btn btn-dark">
                   {storySimulation.cta}
@@ -411,27 +440,27 @@ export default function HomePage() {
       </section>
 
       {/* ---------------------------------------------------------------- */}
-      {/* Pricing                                                           */}
+      {/* Engagements                                                       */}
       {/* ---------------------------------------------------------------- */}
       <section className="section">
         <div className="shell">
           <div className="flex flex-wrap items-end justify-between gap-6">
             <SectionHeading
-              eyebrow={methodNumbers.eyebrow}
-              heading="Three sizes. Fixed prices."
-              lede="Pick your sector and your size. The band, the scope and the price are the ones printed on the pricing page."
+              eyebrow={engagementsSection.eyebrow}
+              heading={engagementsSection.heading}
+              lede={engagementsSection.lede}
             />
-            <Link href="/pricing" className="link-arrow">
-              Full pricing
+            <Link href={engagementsSection.link.href} className="link-arrow">
+              {engagementsSection.link.label}
             </Link>
           </div>
 
           <div className="mt-10">
-            <ScopeCalculator />
+            <ScopeBuilder />
           </div>
 
           <p className="mt-6 max-w-3xl text-xs leading-relaxed text-muted">
-            {shortfallRule} {site.capacityLine}
+            {scopeNote} {site.capacityLine}
           </p>
         </div>
       </section>
@@ -442,8 +471,8 @@ export default function HomePage() {
       <section className="section border-y border-line-soft">
         <div className="shell grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
-            <p className="eyebrow">08 · Questions</p>
-            <h2 className="heading mt-4">The answers owners ask for.</h2>
+            <p className="eyebrow">09 · Questions</p>
+            <h2 className="heading mt-4">The questions worth asking first.</h2>
             <p className="mt-5 text-sm leading-relaxed text-muted">
               A{" "}
               <Glossary
@@ -465,10 +494,10 @@ export default function HomePage() {
             <FAQ limit={4} />
             <div className="mt-6 flex flex-wrap items-center gap-6">
               <Link href="/faq" className="link-arrow">
-                All eight answers
+                All nine answers
               </Link>
               <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted">
-                Eight questions on the FAQ page
+                Nine questions on the FAQ page
               </p>
             </div>
           </div>

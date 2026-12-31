@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Crest, Wordmark } from "@/components/Crest";
+import { Logo } from "@/components/Logo";
 import { DualClock } from "@/components/DualClock";
 import { footerLinks, site } from "@/content/site";
 
@@ -9,14 +9,14 @@ export function Footer() {
       <div className="shell py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link href="/" className="flex items-center gap-3">
-              <Crest size={34} />
-              <Wordmark compact />
+            <Link href="/" className="inline-flex items-center">
+              <Logo height={88} />
               <span className="sr-only">Home</span>
             </Link>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-muted">
-              {site.identityLine} Seven-day assessments for reputation-driven businesses in Addis
-              Ababa: hotels, restaurants and cafés, clinics, real estate practices and event venues.
+              {site.identityLine} Seven-day assessments for single-site businesses in Addis Ababa,
+              and advisory for organisations, public-facing initiatives and brand-led programmes.
+              London standards, applied locally.
             </p>
           </div>
 

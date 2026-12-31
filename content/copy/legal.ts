@@ -99,7 +99,7 @@ export const terms: LegalDocument = {
   title: "Terms of use",
   intro:
     "These terms cover the website, the free Self-Check and any assessment or engagement with Lucid Elegance. They are a draft and require legal review before launch.",
-  updated: "6 December 2026",
+  updated: "31 December 2026",
   sections: [
     {
       heading: "The Self-Check",
@@ -114,19 +114,20 @@ export const terms: LegalDocument = {
       ],
     },
     {
-      heading: "Prices and payment",
+      heading: "Fees and payment",
       list: [
-        "Small: $750. Medium: $1,450. Large: $2,200, invoiced in US dollars.",
+        "The fee is quoted in writing after a short briefing and agreed before work starts.",
+        "Invoices are raised in US dollars, or the local equivalent agreed in the proposal.",
         "The birr equivalent is calculated at the National Bank of Ethiopia rate on the invoice date.",
         "50% is payable on signature and 50% on delivery of the report.",
-        "Additional outlets, visits and rechecks are charged at the published rates.",
-        "Tier 2 and Tier 3 work is quoted after the assessment and agreed in a separate proposal.",
+        "Additional outlets, visits and rechecks are itemised in the written proposal.",
+        "Advisory work is scoped per initiative and set out in a separate written proposal.",
       ],
     },
     {
       heading: "The shortfall rule",
       paragraphs: [
-        "If the report falls short of the number of findings the band promises, nothing further is payable, and the instalment is returned.",
+        "If the report falls short of the finding count stated in the written scope, nothing further is payable, and the instalment is returned.",
       ],
     },
     {

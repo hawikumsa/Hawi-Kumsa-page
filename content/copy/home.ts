@@ -2,7 +2,7 @@ export const hero = {
   eyebrow: "LONDON STANDARDS · ADDIS ABABA",
   headline: "Two cities. One standard.",
   subheadline:
-    "Sixteen years of London business development and marketing research, applied to the businesses in Addis Ababa that live on their reputation: hotels, restaurants and cafés, clinics and wellness centres, real estate practices, and event venues. I look at your business the way a demanding customer sees it, then show you what to fix first.",
+    "Sixteen years of London business development, marketing research and international event work, brought home to Addis Ababa. I work two ways: a seven-day external assessment for hotels, restaurants, clinics, brokerages and venues, and advisory for organisations, public-facing initiatives and brand-led programmes — audience, narrative, international standards and a phased launch roadmap. Different questions; one standard.",
   primaryCta: { label: "Take the free Self-Check", href: "/check" },
   secondaryCta: { label: "Book a 15-minute briefing", href: "/enquire" },
   reassurance: "Free · About ten minutes · No account",
@@ -16,8 +16,30 @@ export const hero = {
   },
 };
 
+export const twoDoors = {
+  eyebrow: "01 · Two ways to work",
+  heading: "One practice. Two doors. One standard.",
+  lede: "Both start the same way: who are you speaking to, what must they come to believe, and what should happen first. One is measured in a week; the other in phases.",
+  doors: [
+    {
+      id: "assessment",
+      eyebrow: "The assessment",
+      audience: "For single-site businesses",
+      body: "Hotels, restaurants and cafés, clinics and wellness centres, real estate practices and event venues. Seven working days, one paid visit as a customer, and a written report: a score for eight areas, the three issues costing you most, and one action for this month on each.",
+      cta: { label: "See how the week runs", href: "/method" },
+    },
+    {
+      id: "advisory",
+      eyebrow: "The advisory",
+      audience: "For organisations and brand-led programmes",
+      body: "Public-facing initiatives and brand-led programmes, alongside the same businesses as they grow. Audience and stakeholder insight, a core narrative and messaging playbook, international communication standards, and a phased launch roadmap — written with your team and handed over to keep.",
+      cta: { label: "See how advisory runs", href: "/engagements#advisory" },
+    },
+  ],
+};
+
 export const whatWeDo = {
-  eyebrow: "01 · The assessment",
+  eyebrow: "03 · The assessment",
   heading: "Find out what customers see, and what to fix first.",
   body: "An assessment looks at your business from the outside. I review your website, your listings and your reviews, and the path from a first message to a confirmed booking. I make a visit as a customer and see how your team responds. You receive a written report, a score for each area, and a plan in order of urgency.",
   points: [
@@ -37,47 +59,30 @@ export const whatWeDo = {
 };
 
 export const proofSection = {
-  eyebrow: "03 · Proof",
+  eyebrow: "06 · Proof",
   heading: "I audited my own site first.",
-  body: "The method I sell is the method I use on my own work. The self-audit records what was wrong, what changed and what was deliberately left. It is public, including the parts that are still unfinished.",
+  body: "The method I bring to clients is the method I use on my own work. The self-audit records what was wrong, what changed and what was deliberately left. It is public, including the parts that are still unfinished.",
   linkLabel: "Read the self-audit",
   href: "/proof",
   referencesNote:
     "Written references are being collected. No client name appears on this site without recorded consent.",
 };
 
-export const methodNumbers = {
-  eyebrow: "04 · The method, in plain numbers",
-  heading: "Three numbers, and nothing subcontracted.",
-  facts: [
-    {
-      figure: "7",
-      unit: "working days",
-      text: "From kick-off to the assessment report, for the Tier 1 assessment.",
-    },
-    {
-      figure: "170",
-      unit: "minutes",
-      text: "The time your team gives up, across the week. Most of it is a single debrief.",
-    },
-    {
-      figure: "1",
-      unit: "assessor",
-      text: "Hawi Kumsa carries out the assessment. Partners are named before any Tier 2 or Tier 3 work starts.",
-    },
-  ],
+export const engagementsSection = {
+  eyebrow: "08 · Engagements",
+  heading: "Three sizes. Scoped before we start.",
+  lede: "Pick your sector and your size. The band and the scope are shown here; the fee comes with the written proposal.",
+  link: { label: "See the engagements", href: "/engagements" },
 };
 
 export const diaspora = {
-  eyebrow: "05 · Why Addis",
-  heading: "Why I am building this in Addis",
+  eyebrow: "07 · Why Addis",
+  heading: "Why Addis",
   portraitCaption: "Hawi Kumsa · Addis Ababa, 2026",
   paragraphs: [
-    "I lived in the United Kingdom for twenty-six years. Sixteen of those were spent working in London after university, in business development first and then in marketing research, and twelve of them inside the research profession itself. I left in 2026, after a career spent in rooms where the detail was the product.",
-    "As a visitor, I also noticed the things customers notice quickly: small gaps in menus, websites, enquiry lines, listings, booking and the first conversation. Those gaps cost trust, and they are fixable. Good businesses here do not need to be rebuilt from scratch. They need the standards international customers expect, applied with the confidence the rest of the city has already shown.",
-    "The timing matters. More visitors, diaspora families and international events are bringing new expectations to Addis. A hotel, a clinic, a brokerage and an event hall are all judged the same way in the first ninety seconds. The businesses that prepare now will keep those customers. The ones that wait will lose them to competitors their customers have never seen.",
-    "I chose to settle here to do my part. I bring sixteen years of London practice, a working knowledge of what international customers expect, and the ability to connect your business to that wider world.",
-    "If this sounds like your business, start with the free Self-Check. It takes about ten minutes.",
+    "Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026: business development, marketing research, audience insight and international conference and showcase delivery, with an MSc from Durham. Twelve of those years were inside the research profession, where the detail was the product.",
+    "Addis has already shown its confidence: new hotels, full restaurants, private clinics, towers and halls that host the world. What it has not shown everywhere is the standard an international audience is used to: prices a visitor can find, an enquiry answered within the hour, a promise kept from the launch to the arrival.",
+    "So, two doors. For a single-site business, an external assessment: one week, one visit, a written report and a plan in order of urgency. For an organisation, a public-facing initiative or a brand-led programme, advisory: audience first, then the narrative, the international standard and a phased roadmap.",
   ],
   signature: "Hawi Kumsa",
   linkLabel: "Read the full letter",
@@ -85,7 +90,7 @@ export const diaspora = {
 };
 
 export const selfCheckSection = {
-  eyebrow: "07 · The Self-Check",
+  eyebrow: "05 · The Self-Check",
   heading: "See where your business stands in ten minutes.",
   body: "Sixteen questions about how customers find you, book, arrive and come back. You see your result straight away. You can receive the full report by email.",
   cta: { label: "Take the free Self-Check", href: "/check" },
@@ -95,11 +100,12 @@ export const selfCheckSection = {
     "A customer simulation, if you add a few business figures.",
     "A full report by email, if you ask for it.",
   ],
+  note: "Built for single-site businesses. On an advisory engagement, the same standard is applied through a briefing.",
 };
 
 export const enquireSection = {
-  eyebrow: "09 · Enquire",
-  heading: "Tell me what is not working.",
+  eyebrow: "10 · Enquire",
+  heading: "Tell me what is not working, or what you are launching.",
   body: "Three fields, one honest answer, and a reply by 18:00 East Africa Time on the next working day. If you would rather talk first, the calendar is on the same page.",
   cta: { label: "Start an enquiry", href: "/enquire" },
 };

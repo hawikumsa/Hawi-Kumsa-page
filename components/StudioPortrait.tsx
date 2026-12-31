@@ -27,7 +27,7 @@ export function StudioPortrait({
         className="object-cover"
       />
       <figcaption className="sr-only">
-        Hawi Kumsa · Business Development and Marketing Research Professional
+        Hawi Kumsa · Founder &amp; Principal Consultant
       </figcaption>
     </figure>
   );

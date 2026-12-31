@@ -21,6 +21,9 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  images: {
+    qualities: [75, 90],
+  },
   // The narrative prompt is read from disk at request time, so it must travel
   // with the serverless bundle.
   outputFileTracingIncludes: {
@@ -32,6 +35,12 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         headers: securityHeaders,
       },
+    ];
+  },
+  async redirects() {
+    return [
+      // The pricing page was retired when public prices were withdrawn.
+      { source: "/pricing", destination: "/engagements", permanent: true },
     ];
   },
 };

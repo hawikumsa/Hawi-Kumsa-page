@@ -1,22 +1,20 @@
 export const hawiPage = {
   eyebrow: "About",
   heading: "Hawi Kumsa",
-  title: "Business Development and Marketing Research Professional",
+  title: "Founder & Principal Consultant",
   standfirst:
-    "Business Development and Marketing Research Professional. Twenty-six years lived in the United Kingdom, sixteen of them working in London from 2010 to 2026, twelve of those inside the marketing research profession. Now based in Addis Ababa, working with the businesses that live on their reputation.",
+    "Independent adviser and assessor in Addis Ababa. Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026 across business development, marketing research, audience insight and international conference and showcase delivery. Now based in Addis.",
   facts: [
-    { figure: "26", unit: "years in the UK", text: "School, university and the years that made the eye." },
-    { figure: "16", unit: "years in London", text: "2010 to 2026, across five named employers, all listed below." },
-    { figure: "12", unit: "years in research", text: "Qualitative and quantitative studies, fieldwork, bid rooms and client development." },
+    { figure: "26", unit: "years in the UK", text: "School, university and the career that shaped the eye." },
+    { figure: "16", unit: "years in London", text: "2010 to 2026: business development, research and strategy, across five named employers." },
+    { figure: "12", unit: "years in research", text: "Studies designed and run end to end, from fieldwork to the boardroom." },
   ],
-  letterHeading: "Why I am building this in Addis",
+  letterHeading: "Why Addis",
   letter: [
-    "I lived in the United Kingdom for twenty-six years and worked in London for sixteen of them, from 2010 to 2026. Twelve of those years were spent inside the marketing research profession: studies designed and run end to end, interviews conducted in person rather than delegated, bid rooms where a number had to survive a challenge, and account plans that ended with a name and a date. The businesses I worked for could not afford to get the detail wrong, and that is the habit I brought back with me.",
-    "I returned to Addis on a family visit. The new hotels stood out, and so did the restaurants, the private clinics, the buildings going up across the city and the halls that host conferences. This city has already shown the confidence. What it has not yet done everywhere is publish the standard.",
-    "As a customer, I noticed what customers notice in the first ninety seconds: a menu without one price, a website with no way to book, an enquiry that goes unanswered for six hours, a listing with no address, a hall with no deposit rule. Those gaps cost trust. They are also fixable, and none of them require rebuilding a business from scratch.",
-    "The timing matters. More visitors, diaspora families and international events are bringing new expectations to Addis. A hotel, a restaurant, a clinic, a developer and an event venue are judged in the same way by someone who has compared them with cities elsewhere. The businesses that prepare now keep those customers. The ones that wait lose them to competitors their customers have already seen online.",
-    "I chose to settle here to do my part. I bring sixteen years of London practice, twelve years of research discipline, and a working knowledge of what an international customer expects before they arrive and after they leave. I can connect your business to that wider world, in writing, in the report, and in the rewrites you keep.",
-    "If this sounds like your business, start with the free Self-Check. It takes about ten minutes, and it needs no account.",
+    "Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026: business development, marketing research, audience insight and international conference and showcase delivery, with an MSc from Durham. Twelve of those years were inside the research profession, where the detail was the product.",
+    "Addis has already shown its confidence: new hotels, full restaurants, private clinics, towers and halls that host the world. What it has not shown everywhere is the standard an international audience is used to: prices a visitor can find, an enquiry answered within the hour, a promise kept from the launch to the arrival.",
+    "So, two doors. For a single-site business, an external assessment: one week, one visit, a written report and a plan in order of urgency. For an organisation, a public-facing initiative or a brand-led programme, advisory: audience first, then the narrative, the international standard and a phased roadmap.",
+    "I came home in 2026 to do my part. If this sounds like your work, start with the free Self-Check, or book a fifteen-minute briefing.",
   ],
   recordHeading: "Verified record",
   timeline: [
@@ -87,16 +85,16 @@ export const hawiPage = {
   howIWorkHeading: "How I work",
   howIWork: [
     {
-      title: "One assessor",
-      text: "The assessment is carried out by Hawi Kumsa. Partners are used only in Tier 2 and Tier 3, and are named in the proposal before work starts.",
+      title: "One hand on the work",
+      text: "The assessment is carried out by Hawi Kumsa. Partners are used only where a project needs them, and are named in the proposal before work starts.",
     },
     {
       title: "Written scope before work starts",
-      text: "You receive the scope, the price and the number of findings the band promises before you sign.",
+      text: "You receive the scope, the fee and the finding count in writing before you sign.",
     },
     {
       title: "The shortfall rule",
-      text: "If the report falls short of the number of findings the band promises, nothing further is payable, and the instalment is returned.",
+      text: "If the report falls short of the finding count stated in the scope, nothing further is payable, and the instalment is returned.",
     },
     {
       title: "The NDA before anything else",

@@ -1,11 +1,11 @@
 export const methodPage = {
   eyebrow: "The method",
-  heading: "Five standards, one week, no theatre.",
+  heading: "One standard, applied two ways.",
   standfirst:
-    "An assessment is a week of looking, asking and writing. It is not an unannounced visit for its own sake, and it is not a list of complaints. It is a score, a set of reasons and a plan in order of urgency.",
+    "The standards never change; only the tempo does. An assessment is measured in a seven-day week. An advisory engagement is measured in phases. Both end in a written plan with an owner and a date against each step.",
   standardsHeading: "The five standards",
   standardsIntro:
-    "Every finding is tied to one of these five. They are the behaviours a customer can feel, whether or not they can name them, in a hotel, a clinic, a restaurant, a sales office or an event venue.",
+    "Every finding is tied to one of these. They are the behaviours a customer can feel, whether or not they can name them, in a hotel, a clinic, a restaurant, a sales office, an event venue or a public-facing programme.",
   weekHeading: "The seven working days",
   weekIntro:
     "Working days, not calendar days. The clock starts at kick-off, when the scope and the deposit are agreed.",
@@ -33,6 +33,33 @@ export const methodPage = {
   ],
   visitNote:
     "Visits are paid at point of sale, not comped. A free stay changes what I see, and it changes what a customer is told afterwards.",
+  advisoryHeading: "The advisory arc",
+  advisoryIntro:
+    "For an organisation, a public-facing initiative or a brand-led programme, the same standard runs through four phases. The work starts with the audience, not the creative.",
+  advisoryPhases: [
+    {
+      step: "Phase one",
+      title: "Audience & stakeholder insight",
+      text: "Defining the target audiences (international visitors, diaspora communities, institutional partners or local buyers) and what drives trust before creative work begins.",
+    },
+    {
+      step: "Phase two",
+      title: "Core brand narrative & messaging",
+      text: "Building one cohesive English and Amharic messaging playbook, tone of voice and creative brief, so every channel speaks with one voice.",
+    },
+    {
+      step: "Phase three",
+      title: "International communication standards",
+      text: "Elevating web, press, partner decks and showcase touchpoints so they hold up under international scrutiny.",
+    },
+    {
+      step: "Phase four",
+      title: "Phased launch roadmap & handover",
+      text: "Sequencing rollout milestones, partner activations and measurable impact targets, then handing the roadmap over cleanly to your internal team.",
+    },
+  ],
+  advisoryOutputs:
+    "You receive the audience map, the messaging playbook and tone of voice, the communication standards note and the phased roadmap — written to be worked from, not archived.",
   scopeHeading: "What is in scope",
   scope: [
     "The website, up to the number of listings your band includes.",
@@ -46,6 +73,8 @@ export const methodPage = {
     "Legal, tax or accounting advice.",
     "Staff disciplinary matters.",
     "Building work, procurement or interior design.",
+    "Advertising campaigns, media buying and design production.",
+    "Event logistics and production.",
     "Anything that requires access to your private financial records.",
   ],
 };

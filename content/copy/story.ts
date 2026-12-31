@@ -1,8 +1,8 @@
 export const storyIntro = {
-  eyebrow: "The customer's walk",
+  eyebrow: "02 · The customer's walk",
   heading: "One booking. Six moments.",
   standfirst:
-    "An Illustrative Standard Specimen: one customer moving through a single-property stay, built to show the standard rather than to report a business. The same six moments run through a clinic enquiry, a property viewing, a table booking and an event enquiry.",
+    "An Illustrative Standard Specimen: one customer moving through a single-property stay, built to show the standard rather than to report a business. The same six moments run through a clinic enquiry, a property viewing, a table booking and an event enquiry, and the same discipline runs through a campaign, where every promise made in public has to survive the handover to delivery.",
   note: "Specimen customer, specimen property. The standards and the findings are real.",
 };
 
@@ -171,7 +171,7 @@ export const storyInterlude = {
 };
 
 export const storyProcess = {
-  eyebrow: "The assessment",
+  eyebrow: "03 · The assessment",
   heading: "I look from the outside, then write down what a guest sees.",
   standfirst:
     "An assessment is not a mystery shop for its own sake. It is an independent reading of your business, followed by a plan you can use.",
@@ -195,7 +195,7 @@ export const storyProcess = {
 };
 
 export const storySimulation = {
-  eyebrow: "The Self-Check",
+  eyebrow: "05 · The Self-Check",
   heading: "See where your business stands before we speak.",
   standfirst:
     "Sixteen questions. A score out of 32, your three weakest areas, and an optional guest simulation built from a few business figures. It takes about ten minutes and needs no account.",
@@ -208,8 +208,8 @@ export const storySimulation = {
 };
 
 export const storyClosing = {
-  eyebrow: "Start here",
-  heading: "Tell me what is not working.",
+  eyebrow: "10 · Enquire",
+  heading: "Tell me what is not working, or what you are launching.",
   standfirst:
     "Three fields, one honest answer, and a reply by 18:00 East Africa Time on the next working day. If you would rather talk first, the calendar and WhatsApp are on the enquiry page.",
   formHeading: "A short enquiry",

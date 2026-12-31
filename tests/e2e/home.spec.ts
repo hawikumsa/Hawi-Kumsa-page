@@ -12,7 +12,7 @@ test.describe("Home page", () => {
 
     for (const href of [
       "/method",
-      "/pricing",
+      "/engagements",
       "/proof",
       "/hawi",
       "/faq",

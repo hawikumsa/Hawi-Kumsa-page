@@ -56,7 +56,7 @@ export default function ProofPage() {
       <PageHero
         eyebrow="Proof"
         title="I audited my own site first."
-        standfirst="The method I sell is the method I use on my own work. This page records what was wrong, what changed and what was deliberately left. It also shows a specimen report, so the shape of the document is public before anyone pays for one."
+        standfirst="The method I bring to clients is the method I use on my own work. This page records what was wrong, what changed and what was deliberately left. It also shows a specimen report, so the shape of the document is public before anyone commissions one."
         mark="Proof · 03"
       >
         <p className="max-w-2xl font-mono text-[0.62rem] uppercase leading-relaxed tracking-[0.12em] text-muted">

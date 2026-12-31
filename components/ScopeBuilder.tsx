@@ -6,29 +6,29 @@ import {
   bandById,
   calculatorExtras,
   calculatorOptions,
-  etbEquivalent,
-  type PriceBand,
+  scopeNote,
+  type ScopeBand,
 } from "@/content/pricing";
 
-export function ScopeCalculator() {
+export function ScopeBuilder() {
   const [optionId, setOptionId] = useState(calculatorOptions[0].id);
   const [choiceIndex, setChoiceIndex] = useState(0);
   const [extras, setExtras] = useState<string[]>([]);
 
   const option = calculatorOptions.find((item) => item.id === optionId) ?? calculatorOptions[0];
   const choice = option.choices[choiceIndex] ?? option.choices[0];
-  const band: PriceBand = bandById(choice.band);
+  const band: ScopeBand = bandById(choice.band);
 
-  const includedExtras = extras.filter((id) => {
-    if (id === "recheck" && band.id === "large") return false;
-    return true;
+  const selectedExtras = calculatorExtras.filter((item) => {
+    if (item.id === "recheck" && band.id === "large") return false;
+    return extras.includes(item.id);
   });
 
-  const addOns = calculatorExtras
-    .filter((extra) => includedExtras.includes(extra.id))
-    .map((extra) => ({ ...extra, etbLabel: etbEquivalent(extra.usd) }));
-
-  const total = band.usd + addOns.reduce((sum, extra) => sum + extra.usd, 0);
+  const query = new URLSearchParams({ from: "scope", band: band.id });
+  if (selectedExtras.length > 0) {
+    query.set("add", selectedExtras.map((item) => item.id).join(","));
+  }
+  const enquireHref = `/enquire?${query.toString()}`;
 
   function toggleExtra(id: string) {
     setExtras((current) =>
@@ -79,11 +79,11 @@ export function ScopeCalculator() {
             ))}
           </div>
 
-          <p className="eyebrow-dark mt-9">Step 3 · Add-ons</p>
+          <p className="eyebrow-dark mt-9">Step 3 · Optional additions</p>
           <div className="mt-4 space-y-3">
             {calculatorExtras.map((extra) => {
               const inLarge = extra.id === "recheck" && band.id === "large";
-              const on = includedExtras.includes(extra.id);
+              const on = selectedExtras.includes(extra);
               return (
                 <button
                   key={extra.id}
@@ -99,9 +99,11 @@ export function ScopeCalculator() {
                   </span>
                   <span className="flex-1 text-sm">
                     {extra.label}
-                    <span className="ml-2 font-mono text-[0.68rem] text-muted">
-                      {inLarge ? "included in the Large band" : `$${extra.usd}`}
-                    </span>
+                    {extra.note ? (
+                      <span className="ml-2 font-mono text-[0.68rem] text-muted">
+                        {extra.note}
+                      </span>
+                    ) : null}
                   </span>
                 </button>
               );
@@ -116,15 +118,8 @@ export function ScopeCalculator() {
             <p className="mt-1 font-mono text-[0.58rem] uppercase tracking-[0.14em] text-muted-dark">
               {band.subtitle}
             </p>
-            <p className="mt-6 font-mono text-4xl leading-none text-accent">
-              ${total.toLocaleString("en-GB")}
-            </p>
-            <p className="mt-2 font-mono text-xs text-muted">
-              {etbEquivalent(total)} at the indicative rate
-            </p>
-            <p className="mt-5 border-t border-ink/12 pt-4 text-xs leading-relaxed text-muted-dark">
-              The birr figure is approximate. The invoice uses the National Bank of Ethiopia rate on
-              the day it is raised.
+            <p className="mt-6 border-t border-ink/12 pt-4 text-xs leading-relaxed text-muted-dark">
+              {scopeNote}
             </p>
           </div>
 
@@ -134,9 +129,11 @@ export function ScopeCalculator() {
                 Band
               </dt>
               <dd className="mt-1 text-sm leading-relaxed text-ink/80">
-                {band.usdLabel} {band.etbLabel}
-                {addOns.length > 0
-                  ? ` plus ${addOns.map((extra) => `${extra.label.toLowerCase()} $${extra.usd}`).join(", ")}.`
+                {band.name} · {band.subtitle.toLowerCase()}
+                {selectedExtras.length > 0
+                  ? `, plus ${selectedExtras
+                      .map((item) => item.label.toLowerCase())
+                      .join(", ")}.`
                   : "."}
               </dd>
             </div>
@@ -155,15 +152,15 @@ export function ScopeCalculator() {
           </dl>
 
           <div className="mt-7 flex flex-wrap gap-3">
-            <Link href="/enquire" className="btn btn-brass">
-              Book a briefing
+            <Link href={enquireHref} className="btn btn-brass">
+              Send this scope with my enquiry
             </Link>
-            <Link href="/pricing" className="btn btn-ghost">
-              Full price list
+            <Link href="/engagements" className="btn btn-ghost">
+              See the engagements
             </Link>
           </div>
           <p className="mt-4 font-mono text-[0.56rem] uppercase tracking-[0.14em] text-muted">
-            Indicative only · confirmed in the proposal
+            Indicative scope · the fee is confirmed in the written proposal
           </p>
         </div>
       </div>

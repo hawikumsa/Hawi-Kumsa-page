@@ -4,7 +4,6 @@ import Link from "next/link";
 import { useEffect } from "react";
 import { checkCopy } from "@/content/copy/check";
 import { pillarName, sectorProfile } from "@/content/sectors";
-import { bandById } from "@/content/pricing";
 import { archetypesFor, OUTCOME_COLOURS, OUTCOMES } from "@/lib/model/simulation";
 import { formatMoney } from "@/lib/money/money";
 import type { ReportModel } from "@/lib/types";
@@ -258,10 +257,10 @@ export function ImpactView({ report }: { report: ReportModel }) {
                     ))}
                   </div>
                   <p className="mt-4 border-t border-ink/15 pt-4 text-xs leading-relaxed text-muted-dark">
-                    The Small assessment is {bandById("small").usdLabel} (
-                    {bandById("small").etbLabel}). One percent of your annual revenue, from
-                    the figures you entered, is {money.formatted.scale_1pct}. That is a comparison of
-                    sizes, not a promise of return.
+                    A full assessment looks at the same eight areas in person, in one week. One
+                    percent of your annual revenue, from the figures you entered, is{" "}
+                    {money.formatted.scale_1pct}. That is a comparison of sizes, not a promise of
+                    return.
                   </p>
                 </div>
               </div>

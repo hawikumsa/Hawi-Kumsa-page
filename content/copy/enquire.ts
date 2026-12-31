@@ -1,15 +1,18 @@
 export const enquireCopy = {
   eyebrow: "Enquire",
-  heading: "Tell me what is not working.",
+  heading: "Tell me what is not working, or what you are launching.",
   standfirst:
     "Three fields, one honest answer, and a reply by 18:00 East Africa Time on the next working day. If you would rather talk first, the calendar is on the same page.",
   scoreAttached: "Your Self-Check score is attached to this enquiry.",
+  scopeAttached: "Your scope is attached to this enquiry:",
   formHeading: "The enquiry",
   nameLabel: "Name",
   roleLabel: "Role (optional)",
-  businessLabel: "Business",
-  businessTypeLabel: "Type of business",
-  messageLabel: "What you want to improve",
+  businessLabel: "Business or initiative",
+  businessTypeLabel: "Type of organisation or initiative",
+  businessTypePlaceholder:
+    "Hotel, restaurant, clinic, brokerage, event venue, public-facing initiative",
+  messageLabel: "What you want to improve or launch",
   messageHint: "A short paragraph is enough. Please do not include guest data.",
   emailLabel: "Email address",
   consent:

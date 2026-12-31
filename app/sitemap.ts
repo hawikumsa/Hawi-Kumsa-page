@@ -4,7 +4,7 @@ import { site } from "@/content/site";
 const routes = [
   { path: "/", priority: 1 },
   { path: "/method", priority: 0.9 },
-  { path: "/pricing", priority: 0.9 },
+  { path: "/engagements", priority: 0.9 },
   { path: "/proof", priority: 0.8 },
   { path: "/hawi", priority: 0.8 },
   { path: "/faq", priority: 0.7 },

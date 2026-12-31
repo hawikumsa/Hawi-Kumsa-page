@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { enquireCopy } from "@/content/copy/enquire";
+import { scopeBands, scopeExtras } from "@/content/pricing";
 import { loadReport } from "@/lib/check/storage";
 import { Turnstile } from "@/components/enquire/Turnstile";
 
@@ -11,6 +12,11 @@ const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY;
 interface AttachedScore {
   total: number;
   band: string;
+}
+
+interface AttachedScope {
+  band: string;
+  extras: string[];
 }
 
 export function EnquiryForm() {
@@ -24,6 +30,7 @@ export function EnquiryForm() {
   const [updates, setUpdates] = useState(false);
   const [token, setToken] = useState<string | null>(null);
   const [attached, setAttached] = useState<AttachedScore | null>(null);
+  const [attachedScope, setAttachedScope] = useState<AttachedScope | null>(null);
   const [state, setState] = useState<"idle" | "sending" | "sent" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
 
@@ -34,6 +41,19 @@ export function EnquiryForm() {
     if (report) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setAttached({ total: report.score.total, band: report.score.band });
+    }
+
+    // The scope builder links here with the chosen band in the query string.
+    const search = new URLSearchParams(window.location.search);
+    const band = scopeBands.find((item) => item.id === search.get("band"));
+    if (search.get("from") === "scope" && band) {
+      const add = (search.get("add") ?? "").split(",");
+      setAttachedScope({
+        band: `${band.name} (${band.subtitle.toLowerCase()})`,
+        extras: scopeExtras
+          .filter((extra) => add.includes(extra.id))
+          .map((extra) => extra.label.toLowerCase()),
+      });
     }
   }, []);
 
@@ -100,12 +120,27 @@ export function EnquiryForm() {
 
   return (
     <form onSubmit={submit} className="paper p-6 sm:p-8">
-      {attached ? (
-        <div className="border-l-2 border-accent bg-ink/[0.04] px-3 py-2">
-          <p className="text-xs leading-relaxed text-ink/80">
-            {enquireCopy.scoreAttached} Score {attached.total} of 32, band{" "}
-            {attached.band.replaceAll("_", " ")}.
-          </p>
+      {attached || attachedScope ? (
+        <div className="space-y-2">
+          {attached ? (
+            <div className="border-l-2 border-accent bg-ink/[0.04] px-3 py-2">
+              <p className="text-xs leading-relaxed text-ink/80">
+                {enquireCopy.scoreAttached} Score {attached.total} of 32, band{" "}
+                {attached.band.replaceAll("_", " ")}.
+              </p>
+            </div>
+          ) : null}
+          {attachedScope ? (
+            <div className="border-l-2 border-accent bg-ink/[0.04] px-3 py-2">
+              <p className="text-xs leading-relaxed text-ink/80">
+                {enquireCopy.scopeAttached} {attachedScope.band}
+                {attachedScope.extras.length > 0
+                  ? `, plus ${attachedScope.extras.join(", ")}`
+                  : ""}
+                .
+              </p>
+            </div>
+          ) : null}
         </div>
       ) : null}
 
@@ -161,7 +196,7 @@ export function EnquiryForm() {
             value={businessType}
             required
             maxLength={80}
-            placeholder="Hotel, restaurant, clinic, brokerage, event venue"
+            placeholder={enquireCopy.businessTypePlaceholder}
             onChange={(event) => setBusinessType(event.target.value)}
           />
         </div>

@@ -2,33 +2,33 @@ export const faqPage = {
   eyebrow: "FAQ",
   heading: "Questions, answered in full.",
   standfirst:
-    "Eight answers for owners and general managers of boutique and luxury hotels, restaurants and cafés, private clinics and wellness centres, real-estate developers and brokerages, and event and conference venues in Addis Ababa. Each one states the mechanism and the rule, not a promise.",
+    "Nine answers for owners, directors and project leads in Addis Ababa — single-site businesses, organisations, public-facing initiatives and brand-led programmes. Each one states the mechanism and the rule, not a promise.",
   mark: "FAQ · 06",
   sections: [
     {
-      title: "What the assessment is.",
+      title: "What Lucid Elegance is.",
       items: [
         {
           question:
             "How is Lucid Elegance different from a marketing or branding agency?",
           answer:
-            "A marketing or branding agency is paid to produce work you can see: a campaign, a logo, a new menu design. Lucid Elegance is paid to produce a written report: a score for each area, the reasons behind it, and a plan in order of urgency. The practice is independent. Nothing is subcontracted by default, and no advertising or media buying is sold alongside the assessment. One auditor carries out the work: Hawi Kumsa. Any partner is named in the proposal before Tier 2 or Tier 3 work starts. The visit is unannounced and feeds the report; it is not a showpiece for a sales pitch.",
+            "A marketing or branding agency is paid to produce work you can see: a campaign, a logo, a new menu. Lucid Elegance is paid for a written judgment and a plan. On the assessment side, that is a score for each area, the reasons behind it and a plan in order of urgency, based on public material and one paid visit as a customer. On the advisory side, it is the audience position, the core narrative, the communication standard and the roadmap. I do not sell advertising, media buying or design, so the advice has nothing to sell behind it. Where a project needs film, translation or design specialists, they are named in the proposal before work starts.",
+        },
+        {
+          question: "What kinds of work do you take on?",
+          answer:
+            "Two kinds. Single-site businesses in Addis Ababa (boutique and luxury hotels, restaurants and cafés, private clinics and wellness centres, real-estate developers and brokerages, and event and conference venues) work with me on an assessment. The band is set by scale rather than sector: Single-site covers up to 40 rooms, a single venue with up to two food and drink outlets, or one initiative. Multi-outlet covers 41 to 120 rooms, up to four outlets with a meeting or events space, or a multi-partner programme. Portfolio covers anything larger: five or more outlets, mixed-use, or a flagship programme. Organisations, public-facing initiatives and brand-led programmes work with me on advisory, scoped per initiative.",
         },
         {
           question:
-            "We already have an internal marketing or operations team — why bring in an external auditor?",
+            "We already have an internal marketing or operations team — why bring in an outside eye?",
           answer:
-            "Because your team sees the business from the inside, and a guest never does. They know why each decision was taken; a first-time visitor has none of that context and ten seconds of patience. That gap is what the assessment measures. The value is not that I understand your trade better than you do: you do. The value is one careful, unannounced read of the business as a stranger sees it, written down with dates, scores and reasons your team can act on. The report is also independent of internal politics: it describes roles and shifts, never individuals, so a finding lands as a process gap rather than a dispute.",
-        },
-        {
-          question: "Which types of businesses and sectors do you work with?",
-          answer:
-            "Boutique and luxury hotels, restaurants and cafés, private clinics and wellness centres, real-estate developers and brokerages, and event and conference venues, all in Addis Ababa. The band is set by scale rather than by sector. Small covers up to 40 rooms, or a single venue with up to two food and drink outlets. Medium covers 41 to 120 rooms, or up to four outlets with a meeting or events space. Large covers anything bigger, five or more outlets, or mixed-use.",
+            "Because your team sees the business from the inside, and a customer never does. They know why each decision was taken; a first-time visitor has none of that context and ten seconds of patience. That gap is what the assessment measures. The value is not that I understand your trade better than you do: you do. The value is one careful read of the business as a stranger sees it, written down with dates, scores and reasons your team can act on. The report is also independent of internal politics: it describes roles and shifts, never individuals, so a finding lands as a process gap rather than a dispute.",
         },
       ],
     },
     {
-      title: "How the week runs.",
+      title: "How the work runs.",
       items: [
         {
           question:
@@ -42,26 +42,31 @@ export const faqPage = {
             "170 minutes in total, across the seven working days: 20 minutes at the kick-off handover, 60 minutes reviewing the draft report, and 90 minutes at the debrief. Anything else the week needs comes from public material or from the visit. Questions during the week are answered by 18:00 East Africa Time on the next working day, and the desk is open from 07:00 to 23:00 East Africa Time every day. The practice takes two engagements a month, so the week belongs to one business at a time.",
         },
         {
+          question: "What does an advisory engagement look like?",
+          answer:
+            "A scoped engagement, run in phases. It opens with audience and stakeholder insight: who you need to move, what they see today and what must they come to believe, through background research and interviews where the answer is not yet known. From there I build the core narrative and messaging playbook, tone of voice and creative brief, set the international communication standard for the work, and lay out a phased launch roadmap with an owner, a milestone and a measure against each step. It suits organisations, public-facing initiatives and brand-led programmes, and the output is written to be worked from, not archived.",
+        },
+        {
           question:
-            "Why do you publish your own self-audit findings — and is our assessment kept strictly confidential?",
+            "Why do you publish your own self-audit findings — and is our work kept strictly confidential?",
           answer:
             "I publish the self-audit of lucidelegance.et at /proof so that anyone can see the standard applied to my own work before paying me to apply it to theirs: twenty-seven findings, dated 5 December 2026, one closed, one met, twenty-five scheduled. Your material is treated the other way round. A one-page non-disclosure agreement is signed before any of it is shared. Nothing about a client is published or shown to another business without written agreement, and the report describes roles and shifts, never individuals. The score stays with you; only the method is public.",
         },
       ],
     },
     {
-      title: "What it costs and what happens after.",
+      title: "Fees and what happens after.",
       items: [
         {
-          question: "How do pricing, USD and ETB invoicing, and payment terms work?",
+          question: "How is the fee set, and how are invoices paid?",
           answer:
-            "The assessment is quoted in US dollars: 01 Small $750, 02 Medium $1,450, 03 Large $2,200. The birr figure on the invoice is calculated at the National Bank of Ethiopia rate on the invoice date, so the birr amounts shown on this site are approximate. Payment runs 50% on signature and 50% on delivery of the report. Add-ons have fixed prices: an additional touchpoint $200, an additional visit $250, a 90-day recheck $350, and the recheck is included in the Large band. There is a shortfall rule: if the report falls short of the number of findings the band promises, nothing further is payable and the instalment already paid is returned.",
+            "Every engagement is quoted in writing after a 15-minute briefing, so the scope, the fee and what you receive are agreed on one page before anything starts. An assessment is a fixed fee set by the size band. Advisory is scoped by phase or by month, with any partner costs and management fee shown separately and named before work starts. Additional visits, touchpoints and the 90-day recheck are itemised in the proposal. Invoices are raised in US dollars, or the local equivalent agreed in the proposal: 50% on signature and 50% on delivery of the report. An assessment fee is credited against advisory signed within 30 days of the report. If a report falls short of the finding count stated in the scope, nothing further is payable and the instalment is returned.",
         },
         {
           question:
             "What happens after day seven — do you help implement the fixes or re-check our score later?",
           answer:
-            "The fixes are yours to make, and the report and the rewrites are yours to keep. If you want the work verified, the 90-day recheck revisits the same surfaces and issues a written comparison of what moved, including when nothing did. If you want help beyond that, it is a separate proposal, built at a day rate with any partner named before work starts, or as a monthly agreement with a written scope and a review at the end of each month. None of it is obligatory. Many clients act on the three priorities from the debrief and simply book the recheck.",
+            "The fixes are yours to make, and the report and the rewrites are yours to keep. If you want the work verified, the 90-day recheck revisits the same surfaces and issues a written comparison of what moved, including when nothing did. If you want help beyond that, it is a separate proposal: advisory scoped by phase, or a monthly agreement with a written scope and a review at the end of each month. Any partner needed for delivery is named and costed before work starts. None of it is obligatory. Many clients act on the three priorities from the debrief and simply book the recheck.",
         },
       ],
     },

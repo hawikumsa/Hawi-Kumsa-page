@@ -1,93 +1,53 @@
-export interface PriceBand {
+export interface ScopeBand {
   id: "small" | "medium" | "large";
   name: string;
   subtitle: string;
-  usd: number;
-  usdLabel: string;
-  etbLabel: string;
   fits: string;
   scope: string;
 }
 
-/* One named rate, used everywhere the birr equivalent is shown. The invoice
-   itself uses the National Bank of Ethiopia rate on the invoice date. */
-export const indicativeRate = {
-  etbPerUsd: 128,
-  label: "128 ETB to the US dollar",
-} as const;
-
-export function etbEquivalent(usd: number): string {
-  const rounded = Math.round((usd * indicativeRate.etbPerUsd) / 1000) * 1000;
-  return `≈ ETB ${rounded.toLocaleString("en-GB")}`;
-}
-
-export const priceBands: PriceBand[] = [
+/* Public fees are deliberately not printed on the site. The bands describe
+   size and scope only; the fee is quoted in the written proposal. */
+export const scopeBands: ScopeBand[] = [
   {
     id: "small",
-    name: "Small",
-    subtitle: "Single-site / focused practice",
-    usd: 750,
-    usdLabel: "$750",
-    etbLabel: etbEquivalent(750),
+    name: "Single-site",
+    subtitle: "Single-initiative",
     fits:
-      "Single-location venue or specialist practice (e.g., boutique hotel up to 40 rooms, standalone restaurant or café, private clinic, boutique brokerage, or single event hall).",
+      "A single-location business or one public-facing initiative: a boutique hotel up to 40 rooms, a standalone restaurant or café, a private clinic, a boutique brokerage, a single event hall, or a single-initiative programme.",
     scope:
-      "1 discreet on-site assessment, full website & mobile journey audit, up to 3 directory/review profiles (Google Maps, TripAdvisor, social), and up to 20 pages of menus, service brochures, or property listings.",
+      "1 discreet on-site assessment, full website & mobile journey audit, up to 3 directory/review profiles (Google Maps, TripAdvisor, social), and up to 20 pages of menus, service brochures, listings or programme material.",
   },
   {
     id: "medium",
-    name: "Medium",
-    subtitle: "Multi-outlet / multi-department operation",
-    usd: 1450,
-    usdLabel: "$1,450",
-    etbLabel: etbEquivalent(1450),
+    name: "Multi-outlet",
+    subtitle: "Multi-partner",
     fits:
-      "Mid-sized operation with multiple customer touchpoints (e.g., 41–120 room hotel, restaurant group up to 4 outlets, multi-department clinic, active residential development, or multi-hall event venue).",
+      "A mid-sized operation with several touchpoints or partners: a 41 to 120 room hotel, a restaurant group up to 4 outlets, a multi-department clinic, an active residential development, a multi-hall venue, or a multi-partner programme.",
     scope:
-      "1 comprehensive on-site assessment across up to 4 touchpoints/outlets, full digital & enquiry pipeline audit, up to 6 listings/profiles, and up to 40 pages of collateral/menus/listings.",
+      "1 comprehensive on-site assessment across up to 4 touchpoints or outlets, full digital & enquiry pipeline audit, up to 6 listings/profiles, and up to 40 pages of collateral, menus, listings or programme material.",
   },
   {
     id: "large",
-    name: "Large",
-    subtitle: "Flagship / multi-site portfolio",
-    usd: 2200,
-    usdLabel: "$2,200",
-    etbLabel: etbEquivalent(2200),
+    name: "Portfolio",
+    subtitle: "Flagship programme",
     fits:
-      "Large-scale or mixed-use enterprise (e.g., 120+ room flagship hotel, 5+ food and drink outlets, multi-branch clinic network, multi-phase real estate portfolio, or major convention complex).",
+      "A large or mixed-use enterprise or flagship programme: a 120+ room hotel, 5 or more food and drink outlets, a multi-branch clinic network, a multi-phase development, a convention complex, or a portfolio of initiatives.",
     scope:
-      "Multi-touchpoint on-site assessment across 5+ outlets/sites, full digital & cross-channel response audit, up to 10 listings/profiles, and up to 60 pages of collateral/menus/listings.",
+      "Multi-touchpoint on-site assessment across 5+ outlets/sites, full digital & cross-channel response audit, up to 10 listings/profiles, and up to 60 pages of collateral, menus, listings or programme material.",
   },
 ];
 
-export interface Extra {
-  name: string;
-  usd: number;
-  usdLabel: string;
-  etbLabel: string;
+export interface ScopeExtra {
+  id: string;
+  label: string;
   note?: string;
 }
 
-export const extras: Extra[] = [
-  {
-    name: "Additional touchpoint or outlet",
-    usd: 200,
-    usdLabel: "$200",
-    etbLabel: etbEquivalent(200),
-  },
-  {
-    name: "Additional visit",
-    usd: 250,
-    usdLabel: "$250",
-    etbLabel: etbEquivalent(250),
-  },
-  {
-    name: "90-day recheck",
-    usd: 350,
-    usdLabel: "$350",
-    etbLabel: etbEquivalent(350),
-    note: "Included in the Large band.",
-  },
+export const scopeExtras: ScopeExtra[] = [
+  { id: "touchpoint", label: "An additional touchpoint or outlet" },
+  { id: "visit", label: "A second visit" },
+  { id: "recheck", label: "The 90-day recheck", note: "Included in the Portfolio band." },
 ];
 
 export const paymentTerms = [
@@ -96,35 +56,24 @@ export const paymentTerms = [
 ];
 
 export const creditTerms =
-  "The assessment fee is credited against Tier 2 or Tier 3 if signed within 30 days of the report.";
+  "The assessment fee is credited against advisory signed within 30 days of the report.";
 
 export const shortfallRule =
-  "If the report falls short of the number of findings this band promises, nothing further is payable, and the instalment is returned.";
+  "If the report falls short of the finding count stated in the written scope, nothing further is payable, and the instalment is returned.";
 
-export const currencyLine =
-  "Prices are in US dollars. The birr figure is shown for reference at an indicative rate of " +
-  `${indicativeRate.label}. The birr equivalent on the invoice is calculated at the National Bank of Ethiopia rate on the day I invoice.`;
+export const scopeNote =
+  "Every fee is quoted in the written proposal, with the scope, the finding count and the payment terms on one page.";
 
-export const tierNote = "Quoted after your assessment. Here is how the price is built.";
+export const advisoryNote =
+  "Advisory is scoped per initiative: after a short briefing, the phases, the fee and what you receive are set out in one written proposal.";
 
-export const tierBuild = [
-  {
-    name: "Tier 2",
-    text: "Days at a day rate, partner costs at cost plus a disclosed management fee, and expenses at cost. The day rate is not published; it is stated in the proposal.",
-  },
-  {
-    name: "Tier 3",
-    text: "A monthly agreement, built the same way, with a written scope and a review at the end of each month.",
-  },
-];
-
-/* The choices behind the homepage Scope Calculator. */
+/* The choices behind the Scope Builder. */
 export interface CalculatorOption {
   id: string;
   label: string;
   /* Counted items in this sector that decide the band. */
   unit: string;
-  choices: { value: number; label: string; band: PriceBand["id"] }[];
+  choices: { value: number; label: string; band: ScopeBand["id"] }[];
 }
 
 export const calculatorOptions: CalculatorOption[] = [
@@ -178,14 +127,20 @@ export const calculatorOptions: CalculatorOption[] = [
       { value: 5, label: "A convention complex", band: "large" },
     ],
   },
+  {
+    id: "initiative",
+    label: "Organisation, initiative or brand-led programme",
+    unit: "initiatives",
+    choices: [
+      { value: 1, label: "Single-site or single initiative", band: "small" },
+      { value: 4, label: "Multi-outlet or multi-partner", band: "medium" },
+      { value: 5, label: "Portfolio or flagship programme", band: "large" },
+    ],
+  },
 ];
 
-export const calculatorExtras = [
-  { id: "touchpoint", label: "Add a touchpoint or outlet", usd: 200 },
-  { id: "visit", label: "Add a second visit", usd: 250 },
-  { id: "recheck", label: "Add the 90-day recheck", usd: 350 },
-] as const;
+export const calculatorExtras = scopeExtras;
 
-export function bandById(id: PriceBand["id"]): PriceBand {
-  return priceBands.find((band) => band.id === id) ?? priceBands[0];
+export function bandById(id: ScopeBand["id"]): ScopeBand {
+  return scopeBands.find((band) => band.id === id) ?? scopeBands[0];
 }

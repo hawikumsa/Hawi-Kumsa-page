@@ -8,7 +8,7 @@ import { standards } from "@/content/standards";
 export const metadata: Metadata = {
   title: "Method",
   description:
-    "The five standards, the seven working days and the scope of an assessment of a hotel, restaurant, clinic, real estate practice or event venue.",
+    "The five standards, the seven working days of an assessment and the four-phase advisory arc for organisations, public-facing initiatives and brand-led programmes in Addis Ababa.",
 };
 
 export default function MethodPage() {
@@ -100,10 +100,34 @@ export default function MethodPage() {
         </div>
       </section>
 
+      <section id="advisory" className="section">
+        <div className="shell">
+          <SectionHeading
+            eyebrow="03 · The advisory arc"
+            heading={methodPage.advisoryHeading}
+            lede={methodPage.advisoryIntro}
+          />
+          <div className="mt-12 grid gap-5 md:grid-cols-2">
+            {methodPage.advisoryPhases.map((phase) => (
+              <article key={phase.title} className="card p-6">
+                <p className="font-mono text-[0.58rem] uppercase tracking-[0.14em] text-accent">
+                  {phase.step}
+                </p>
+                <h3 className="mt-2 font-serif text-2xl">{phase.title}</h3>
+                <p className="mt-3 text-sm leading-relaxed text-muted">{phase.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-ink/80">
+            {methodPage.advisoryOutputs}
+          </p>
+        </div>
+      </section>
+
       <section className="section">
         <div className="shell grid gap-12 lg:grid-cols-2">
           <div>
-            <p className="eyebrow">03 · In scope</p>
+            <p className="eyebrow">04 · In scope</p>
             <h2 className="heading mt-4">{methodPage.scopeHeading}</h2>
             <ul className="mt-7 space-y-3">
               {methodPage.scope.map((item) => (
@@ -115,7 +139,7 @@ export default function MethodPage() {
             </ul>
           </div>
           <div>
-            <p className="eyebrow">04 · Out of scope</p>
+            <p className="eyebrow">05 · Out of scope</p>
             <h2 className="heading mt-4">What this is not.</h2>
             <ul className="mt-7 space-y-3">
               {methodPage.outOfScope.map((item) => (
@@ -136,8 +160,8 @@ export default function MethodPage() {
             <Link href="/check" className="btn btn-brass">
               Take the Self-Check
             </Link>
-            <Link href="/pricing" className="btn btn-ghost">
-              See the prices
+            <Link href="/engagements" className="btn btn-ghost">
+              See the engagements
             </Link>
           </div>
         </div>

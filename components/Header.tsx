@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Crest, Wordmark } from "@/components/Crest";
+import { Logo } from "@/components/Logo";
 import { DualClock } from "@/components/DualClock";
 import { navigation } from "@/content/site";
 
@@ -63,9 +63,8 @@ export function Header() {
     <>
       <header className="site-header">
         <div className="shell flex min-h-[4.5rem] items-center justify-between gap-6">
-          <Link href="/" className="flex items-center gap-3">
-            <Crest size={36} />
-            <Wordmark />
+          <Link href="/" className="flex items-center">
+            <Logo height={56} priority />
             <span className="sr-only">Home</span>
           </Link>
 

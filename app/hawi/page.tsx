@@ -9,7 +9,7 @@ import ukProof from "@/content/uk-proof.json";
 export const metadata: Metadata = {
   title: "Hawi Kumsa",
   description:
-    "Hawi Kumsa, Business Development and Marketing Research Professional. Twenty-six years in the United Kingdom, sixteen years working in London from 2010 to 2026, now assessing hotels, restaurants, clinics, real estate practices and event venues in Addis Ababa.",
+    "Hawi Kumsa, Founder & Principal Consultant of Lucid Elegance. Twenty-six years in the United Kingdom, sixteen of them in London from 2010 to 2026, now advising and assessing businesses, organisations and brand-led programmes in Addis Ababa.",
 };
 
 export default function HawiPage() {
